@@ -1,0 +1,1410 @@
+[2025-07-31 16:47:15,289] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-07-31 17:00:31,709] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\admin.py changed, reloading.
+[2025-07-31 17:00:33,639] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-01 15:10:07,198] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\urls.py changed, reloading.
+[2025-08-01 15:10:18,694] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-01 15:10:49,455] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\urls.py changed, reloading.
+[2025-08-01 15:10:52,035] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-01 15:11:10,146] WARNING [log:253] Not Found: /
+[2025-08-01 15:11:10,146] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-01 15:11:11,061] WARNING [log:253] Not Found: /favicon.ico
+[2025-08-01 15:11:11,061] WARNING [basehttp:213] "GET /favicon.ico HTTP/1.1" 404 2357
+[2025-08-01 15:11:33,849] INFO [basehttp:213] "GET /users/register HTTP/1.1" 301 0
+[2025-08-01 15:11:34,835] WARNING [log:253] Method Not Allowed: /users/register/
+[2025-08-01 15:11:34,835] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 405 10469
+[2025-08-01 15:11:35,222] INFO [basehttp:213] "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+[2025-08-01 15:11:35,246] INFO [basehttp:213] "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+[2025-08-01 15:11:35,286] INFO [basehttp:213] "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+[2025-08-01 15:11:35,389] INFO [basehttp:213] "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+[2025-08-01 15:11:35,446] INFO [basehttp:213] "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+[2025-08-01 15:11:35,462] INFO [basehttp:213] "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+[2025-08-01 15:11:35,472] INFO [basehttp:213] "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+[2025-08-01 15:11:35,480] INFO [basehttp:213] "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+[2025-08-01 15:11:35,544] INFO [basehttp:213] "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+[2025-08-01 15:11:35,544] INFO [basehttp:213] "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+[2025-08-01 15:11:35,552] INFO [basehttp:213] "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+[2025-08-01 15:11:35,650] INFO [basehttp:213] "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+[2025-08-01 19:07:05,562] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\models.py changed, reloading.
+[2025-08-01 19:07:07,113] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-01 19:11:59,932] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\models.py changed, reloading.
+[2025-08-01 19:12:01,561] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-01 19:17:40,418] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\models.py changed, reloading.
+[2025-08-01 19:17:41,763] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-04 15:50:59,882] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 15:51:00,012] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 15:51:01,548] WARNING [views:32] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')], 'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 15:51:01,548] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 15:51:01,548] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 15:51:01,548] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 16:06:10,657] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 16:06:10,663] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 16:06:12,035] WARNING [views:32] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')], 'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 16:06:12,037] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 16:06:12,048] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 16:06:12,050] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 16:44:15,040] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 16:44:15,049] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 16:44:16,402] WARNING [views:32] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')], 'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 16:44:16,404] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 16:44:16,412] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 16:44:16,413] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 17:38:21,149] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 17:38:21,213] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 17:38:22,617] WARNING [views:32] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')], 'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 17:38:22,619] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 17:38:22,629] WARNING [views:32] User registration failed. Errors: {'non_field_errors': [ErrorDetail(string='This password is too short. It must contain at least 8 characters.', code='password_too_short')]}
+[2025-08-04 17:38:22,633] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 17:39:45,472] INFO [serializers:61] User created successfully: testuser@example.com
+[2025-08-04 17:39:45,473] ERROR [views:49] Unexpected error during registration: Cannot resolve keyword 'is_active' into field. Choices are: created_at, expires_at, id, ip_address, is_used, token, user, user_agent, user_id
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py", line 24, in post
+    user = serializer.save()
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py", line 67, in create
+    EmailVerificationToken.objects.filter(user=user, is_active=True).delete()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1493, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1511, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1518, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1646, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1678, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1526, in build_filter
+    lookups, parts, reffed_expression = self.solve_lookup_type(arg, summarize)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1333, in solve_lookup_type
+    _, field, _, lookup_parts = self.names_to_path(lookup_splitted, self.get_meta())
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1805, in names_to_path
+    raise FieldError(
+django.core.exceptions.FieldError: Cannot resolve keyword 'is_active' into field. Choices are: created_at, expires_at, id, ip_address, is_used, token, user, user_agent, user_id
+[2025-08-04 17:39:45,843] ERROR [log:253] Internal Server Error: /users/register/
+[2025-08-04 17:39:47,231] WARNING [views:32] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')], 'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 17:39:47,256] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 17:39:47,267] WARNING [views:32] User registration failed. Errors: {'non_field_errors': [ErrorDetail(string='This password is too short. It must contain at least 8 characters.', code='password_too_short')]}
+[2025-08-04 17:39:47,268] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 19:20:54,161] INFO [serializers:61] User created successfully: testuser@example.com
+[2025-08-04 19:20:54,171] ERROR [views:49] Unexpected error during registration: Cannot resolve keyword 'is_active' into field. Choices are: created_at, expires_at, id, ip_address, is_used, token, user, user_agent, user_id
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py", line 24, in post
+    user = serializer.save()
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py", line 67, in create
+    EmailVerificationToken.objects.filter(user=user, is_active=True).delete()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1493, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1511, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1518, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1646, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1678, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1526, in build_filter
+    lookups, parts, reffed_expression = self.solve_lookup_type(arg, summarize)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1333, in solve_lookup_type
+    _, field, _, lookup_parts = self.names_to_path(lookup_splitted, self.get_meta())
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1805, in names_to_path
+    raise FieldError(
+django.core.exceptions.FieldError: Cannot resolve keyword 'is_active' into field. Choices are: created_at, expires_at, id, ip_address, is_used, token, user, user_agent, user_id
+[2025-08-04 19:20:54,295] ERROR [log:253] Internal Server Error: /users/register/
+[2025-08-04 19:20:55,578] WARNING [views:32] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')], 'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 19:20:55,607] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 19:20:55,617] WARNING [views:32] User registration failed. Errors: {'non_field_errors': [ErrorDetail(string='This password is too short. It must contain at least 8 characters.', code='password_too_short')]}
+[2025-08-04 19:20:55,621] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 19:20:56,674] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 19:20:56,675] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 19:20:56,680] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 19:20:56,683] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 19:20:56,708] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 19:20:56,709] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 19:20:56,735] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 19:20:56,737] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 19:20:56,772] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 19:20:56,774] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 19:20:56,805] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 19:20:56,807] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 19:20:56,811] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 19:20:56,812] WARNING [log:253] Bad Request: /users/register/
+[2025-08-04 19:20:56,840] WARNING [views:32] User registration failed. Errors: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-04 19:20:56,841] WARNING [log:253] Bad Request: /users/register/
+[2025-08-05 14:32:19,283] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 14:32:39,304] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-05 14:32:41,380] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 14:32:46,793] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\urls.py changed, reloading.
+[2025-08-05 14:32:48,284] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 14:38:46,090] WARNING [log:253] Not Found: /
+[2025-08-05 14:38:46,092] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-05 14:38:47,208] WARNING [log:253] Not Found: /favicon.ico
+[2025-08-05 14:38:47,209] WARNING [basehttp:213] "GET /favicon.ico HTTP/1.1" 404 2357
+[2025-08-05 14:38:53,497] INFO [basehttp:213] "GET /admin HTTP/1.1" 301 0
+[2025-08-05 14:38:53,559] INFO [basehttp:213] "GET /admin/ HTTP/1.1" 302 0
+[2025-08-05 14:38:54,748] INFO [basehttp:213] "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4173
+[2025-08-05 14:38:55,095] INFO [basehttp:213] "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+[2025-08-05 14:38:55,167] INFO [basehttp:213] "GET /static/admin/css/login.css HTTP/1.1" 200 951
+[2025-08-05 14:38:55,179] INFO [basehttp:213] "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+[2025-08-05 14:38:55,185] INFO [basehttp:213] "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+[2025-08-05 14:38:55,203] INFO [basehttp:213] "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+[2025-08-05 14:38:55,350] INFO [basehttp:213] "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+[2025-08-05 14:38:55,350] INFO [basehttp:213] "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+[2025-08-05 14:38:59,300] INFO [basehttp:213] "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4335
+[2025-08-05 14:39:56,160] INFO [basehttp:213] "GET /users/register HTTP/1.1" 301 0
+[2025-08-05 14:39:56,637] WARNING [log:253] Method Not Allowed: /users/register/
+[2025-08-05 14:39:56,638] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 405 10469
+[2025-08-05 14:39:56,730] INFO [basehttp:213] "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+[2025-08-05 14:39:56,731] INFO [basehttp:213] "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+[2025-08-05 14:39:56,735] INFO [basehttp:213] "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+[2025-08-05 14:39:56,740] INFO [basehttp:213] "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+[2025-08-05 14:39:56,938] INFO [basehttp:213] "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+[2025-08-05 14:39:56,940] INFO [basehttp:213] "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+[2025-08-05 14:39:56,941] INFO [basehttp:213] "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+[2025-08-05 14:39:56,943] INFO [basehttp:213] "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+[2025-08-05 14:39:56,971] INFO [basehttp:213] "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+[2025-08-05 14:39:56,996] INFO [basehttp:213] "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+[2025-08-05 14:39:57,041] INFO [basehttp:213] "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+[2025-08-05 14:39:57,076] INFO [basehttp:213] "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+[2025-08-05 14:41:16,785] INFO [serializers:61] User created successfully: testuser@example.com
+[2025-08-05 14:41:16,786] ERROR [views:49] Unexpected error during registration: Cannot resolve keyword 'is_active' into field. Choices are: created_at, expires_at, id, ip_address, is_used, token, user, user_agent, user_id
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py", line 24, in post
+    user = serializer.save()
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py", line 67, in create
+    EmailVerificationToken.objects.filter(user=user, is_active=True).delete()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1493, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1511, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1518, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1646, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1678, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1526, in build_filter
+    lookups, parts, reffed_expression = self.solve_lookup_type(arg, summarize)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1333, in solve_lookup_type
+    _, field, _, lookup_parts = self.names_to_path(lookup_splitted, self.get_meta())
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1805, in names_to_path
+    raise FieldError(
+django.core.exceptions.FieldError: Cannot resolve keyword 'is_active' into field. Choices are: created_at, expires_at, id, ip_address, is_used, token, user, user_agent, user_id
+[2025-08-05 14:41:16,993] ERROR [log:253] Internal Server Error: /users/register/
+[2025-08-05 14:41:16,994] ERROR [basehttp:213] "POST /users/register/ HTTP/1.1" 500 10457
+[2025-08-05 14:45:53,667] WARNING [views:32] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')]}
+[2025-08-05 14:45:53,960] WARNING [log:253] Bad Request: /users/register/
+[2025-08-05 14:45:53,962] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 10477
+[2025-08-05 15:00:28,636] WARNING [views:32] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')]}
+[2025-08-05 15:00:28,653] WARNING [log:253] Bad Request: /users/register/
+[2025-08-05 15:00:28,654] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 10477
+[2025-08-05 15:00:48,436] INFO [serializers:61] User created successfully: user@example.com
+[2025-08-05 15:00:48,436] ERROR [views:49] Unexpected error during registration: Cannot resolve keyword 'is_active' into field. Choices are: created_at, expires_at, id, ip_address, is_used, token, user, user_agent, user_id
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py", line 24, in post
+    user = serializer.save()
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py", line 67, in create
+    EmailVerificationToken.objects.filter(user=user, is_active=True).delete()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1493, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1511, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\query.py", line 1518, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1646, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1678, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1526, in build_filter
+    lookups, parts, reffed_expression = self.solve_lookup_type(arg, summarize)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1333, in solve_lookup_type
+    _, field, _, lookup_parts = self.names_to_path(lookup_splitted, self.get_meta())
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1805, in names_to_path
+    raise FieldError(
+django.core.exceptions.FieldError: Cannot resolve keyword 'is_active' into field. Choices are: created_at, expires_at, id, ip_address, is_used, token, user, user_agent, user_id
+[2025-08-05 15:00:48,450] ERROR [log:253] Internal Server Error: /users/register/
+[2025-08-05 15:00:48,452] ERROR [basehttp:213] "POST /users/register/ HTTP/1.1" 500 10457
+[2025-08-05 15:07:30,860] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 15:07:34,815] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 16:10:22,752] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 16:10:28,128] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 16:29:42,531] WARNING [views:32] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')]}
+[2025-08-05 16:29:42,884] WARNING [log:253] Bad Request: /users/register/
+[2025-08-05 16:29:42,886] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 10477
+[2025-08-05 16:30:03,037] WARNING [views:32] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')]}
+[2025-08-05 16:30:03,047] WARNING [log:253] Bad Request: /users/register/
+[2025-08-05 16:30:03,048] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 10477
+[2025-08-05 16:30:29,395] INFO [serializers:71] User created: tope@example.com from IP 127.0.0.1
+[2025-08-05 16:30:29,621] ERROR [serializers:91] Registration failed for tope@example.com from IP 127.0.0.1: log_user_activity() got multiple values for argument 'request'
+[2025-08-05 16:30:29,622] ERROR [views:45] Validation error during registration: [ErrorDetail(string='Something went wrong during registration.', code='invalid')]
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py", line 78, in create
+    log_user_activity(user, action="REGISTER", request=request)
+TypeError: log_user_activity() got multiple values for argument 'request'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py", line 24, in post
+    user = serializer.save()
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py", line 92, in create
+    raise serializers.ValidationError("Something went wrong during registration.")
+rest_framework.exceptions.ValidationError: [ErrorDetail(string='Something went wrong during registration.', code='invalid')]
+[2025-08-05 16:30:29,698] WARNING [log:253] Unprocessable Entity: /users/register/
+[2025-08-05 16:30:29,700] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 422 10452
+[2025-08-05 16:46:23,247] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-05 16:46:27,994] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 16:47:07,961] WARNING [log:253] Method Not Allowed: /users/register/
+[2025-08-05 16:47:07,962] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 405 10418
+[2025-08-05 16:47:22,489] INFO [serializers:71] User created: tope@example.com from IP 127.0.0.1
+[2025-08-05 16:47:22,559] ERROR [serializers:91] Registration failed for tope@example.com from IP 127.0.0.1: log_user_activity() got multiple values for argument 'request'
+[2025-08-05 16:47:22,567] WARNING [log:253] Bad Request: /users/register/
+[2025-08-05 16:47:22,570] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 10396
+[2025-08-05 16:56:18,304] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 16:56:19,800] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 16:56:53,439] WARNING [log:253] Method Not Allowed: /users/register/
+[2025-08-05 16:56:53,441] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 405 10418
+[2025-08-05 16:57:05,510] INFO [serializers:71] User created: tope@example.com from IP 127.0.0.1
+[2025-08-05 16:57:05,517] ERROR [serializers:91] Registration failed for tope@example.com from IP 127.0.0.1: log_user_activity() got multiple values for argument 'request'
+[2025-08-05 16:57:05,529] WARNING [log:253] Bad Request: /users/register/
+[2025-08-05 16:57:05,530] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 10427
+[2025-08-05 17:09:01,432] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\utils\logging_utils.py changed, reloading.
+[2025-08-05 17:09:03,181] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 17:13:54,381] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\utils\logging_utils.py changed, reloading.
+[2025-08-05 17:13:56,009] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 17:14:55,504] WARNING [log:253] Method Not Allowed: /users/register/
+[2025-08-05 17:14:55,505] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 405 10418
+[2025-08-05 17:15:03,631] INFO [serializers:71] User created: tope@example.com from IP 127.0.0.1
+[2025-08-05 17:15:03,638] ERROR [serializers:91] Registration failed for tope@example.com from IP 127.0.0.1: log_user_activity() got multiple values for argument 'request'
+[2025-08-05 17:15:03,652] WARNING [log:253] Bad Request: /users/register/
+[2025-08-05 17:15:03,653] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 10427
+[2025-08-05 17:17:22,517] WARNING [log:253] Method Not Allowed: /users/register/
+[2025-08-05 17:17:22,518] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 405 10418
+[2025-08-05 17:21:03,698] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\utils\logging_utils.py changed, reloading.
+[2025-08-05 17:21:05,220] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 17:23:09,326] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 17:23:18,050] WARNING [log:253] Not Found: /
+[2025-08-05 17:23:18,051] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-05 17:23:18,443] WARNING [log:253] Not Found: /
+[2025-08-05 17:23:18,443] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-05 17:23:54,772] INFO [serializers:71] User created: tope@example.com from IP 127.0.0.1
+[2025-08-05 17:23:54,780] ERROR [serializers:91] Registration failed for tope@example.com from IP 127.0.0.1: log_user_activity() got multiple values for argument 'request'
+[2025-08-05 17:23:54,838] WARNING [log:253] Bad Request: /users/register/
+[2025-08-05 17:23:54,839] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 10427
+[2025-08-05 17:36:13,406] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 17:36:13,432] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 17:36:15,270] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 17:36:15,440] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 17:37:04,523] WARNING [log:253] Method Not Allowed: /users/register/
+[2025-08-05 17:37:04,523] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 405 10418
+[2025-08-05 17:37:13,370] INFO [serializers:71] User created: tope@example.com from IP 127.0.0.1
+[2025-08-05 17:37:13,588] ERROR [serializers:91] Registration failed for tope@example.com from IP 127.0.0.1: 'Settings' object has no attribute 'FRONTEND_BASE_URL'
+[2025-08-05 17:37:13,609] WARNING [log:253] Bad Request: /users/register/
+[2025-08-05 17:37:13,611] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 10429
+[2025-08-05 17:45:58,593] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\utils\email.py changed, reloading.
+[2025-08-05 17:45:58,656] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\utils\email.py changed, reloading.
+[2025-08-05 17:46:00,291] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 17:46:00,298] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 17:46:52,260] WARNING [log:253] Method Not Allowed: /users/register/
+[2025-08-05 17:46:52,261] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 405 10418
+[2025-08-05 17:46:59,827] INFO [serializers:71] User created: tope@example.com from IP 127.0.0.1
+[2025-08-05 17:47:02,173] INFO [serializers:86] Sent verification email to tope@example.com
+[2025-08-05 17:47:02,370] INFO [views:20] User registered successfully: tope@example.com
+[2025-08-05 17:47:02,380] INFO [basehttp:213] "POST /users/register/ HTTP/1.1" 201 10610
+[2025-08-05 18:40:06,890] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 18:40:06,898] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 18:40:15,658] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 18:40:15,660] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 18:53:57,840] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 18:53:57,842] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 18:53:59,976] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 18:54:00,246] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 18:57:43,073] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-05 18:57:43,074] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-05 18:57:44,509] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 18:57:44,509] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:00:01,078] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-05 19:00:01,086] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-05 19:00:03,035] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:00:03,039] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:05:14,114] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\urls.py changed, reloading.
+[2025-08-05 19:05:14,118] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\urls.py changed, reloading.
+[2025-08-05 19:05:15,956] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:05:16,108] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:11:43,708] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 19:11:43,731] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 19:11:45,386] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:11:45,402] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:12:36,180] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-05 19:12:37,269] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-05 19:12:37,875] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:12:39,028] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:36:39,151] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-05 19:36:39,167] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-05 19:36:41,220] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:36:41,235] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:37:29,701] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-05 19:37:29,742] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-05 19:37:31,339] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:37:31,365] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:39:18,746] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-05 19:39:18,798] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-05 19:39:20,546] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 19:39:20,556] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:12:10,930] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-05 20:12:10,997] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-05 20:12:16,436] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:12:16,502] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:42:35,526] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-05 20:42:35,531] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-05 20:42:37,465] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:42:37,472] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:42:43,249] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\utils\logging_utils.py changed, reloading.
+[2025-08-05 20:42:43,311] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\utils\logging_utils.py changed, reloading.
+[2025-08-05 20:42:45,397] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:42:45,433] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:42:59,325] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-05 20:42:59,363] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-05 20:43:01,901] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:43:01,946] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:43:04,531] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\urls.py changed, reloading.
+[2025-08-05 20:43:04,565] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\urls.py changed, reloading.
+[2025-08-05 20:43:06,204] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:43:06,252] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:45:07,013] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 20:45:07,027] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 20:45:08,854] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:45:08,863] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:46:48,725] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 20:46:49,901] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 20:46:50,751] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:46:52,202] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:47:30,262] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 20:47:30,276] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-05 20:47:31,897] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-05 20:47:31,897] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 13:05:27,639] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 13:05:41,441] WARNING [log:253] Not Found: /
+[2025-08-06 13:05:41,443] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-06 13:05:43,583] WARNING [log:253] Not Found: /favicon.ico
+[2025-08-06 13:05:43,585] WARNING [basehttp:213] "GET /favicon.ico HTTP/1.1" 404 2357
+[2025-08-06 13:06:02,886] INFO [basehttp:213] "GET /users/login HTTP/1.1" 301 0
+[2025-08-06 13:06:03,638] WARNING [log:253] Method Not Allowed: /users/login/
+[2025-08-06 13:06:03,639] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 405 10394
+[2025-08-06 13:06:04,188] INFO [basehttp:213] "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 304 0
+[2025-08-06 13:06:04,189] INFO [basehttp:213] "GET /static/rest_framework/css/default.css HTTP/1.1" 304 0
+[2025-08-06 13:06:04,190] INFO [basehttp:213] "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 304 0
+[2025-08-06 13:06:04,195] INFO [basehttp:213] "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 304 0
+[2025-08-06 13:06:04,197] INFO [basehttp:213] "GET /static/rest_framework/js/csrf.js HTTP/1.1" 304 0
+[2025-08-06 13:06:04,197] INFO [basehttp:213] "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 304 0
+[2025-08-06 13:06:04,200] INFO [basehttp:213] "GET /static/rest_framework/css/prettify.css HTTP/1.1" 304 0
+[2025-08-06 13:06:04,200] INFO [basehttp:213] "GET /static/rest_framework/js/default.js HTTP/1.1" 304 0
+[2025-08-06 13:06:04,209] INFO [basehttp:213] "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 304 0
+[2025-08-06 13:06:04,248] INFO [basehttp:213] "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 304 0
+[2025-08-06 13:06:04,248] INFO [basehttp:213] "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 304 0
+[2025-08-06 13:06:04,365] INFO [basehttp:213] "GET /static/rest_framework/img/grid.png HTTP/1.1" 304 0
+[2025-08-06 13:06:33,708] WARNING [log:253] Bad Request: /users/login/
+[2025-08-06 13:06:33,710] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 400 10447
+[2025-08-06 13:07:19,126] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 13:07:19,126] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 10390
+[2025-08-06 13:08:26,963] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 13:08:26,964] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 10390
+[2025-08-06 13:33:53,192] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\models.py changed, reloading.
+[2025-08-06 13:33:54,875] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 13:46:27,828] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\models.py changed, reloading.
+[2025-08-06 13:46:35,402] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 14:01:36,598] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-06 14:01:38,182] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 14:05:34,269] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-06 14:05:35,889] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 14:08:18,434] WARNING [log:253] Method Not Allowed: /users/register/
+[2025-08-06 14:08:18,435] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 405 10418
+[2025-08-06 14:09:33,610] INFO [serializers:74] User created: femi@example.com from IP 127.0.0.1
+[2025-08-06 14:09:36,151] INFO [serializers:93] Sent verification email to femi@example.com
+[2025-08-06 14:09:36,210] INFO [views:21] User registered successfully: femi@example.com
+[2025-08-06 14:09:36,217] INFO [basehttp:213] "POST /users/register/ HTTP/1.1" 201 10610
+[2025-08-06 14:11:24,139] WARNING [log:253] Method Not Allowed: /users/verify-email/
+[2025-08-06 14:11:24,140] WARNING [basehttp:213] "GET /users/verify-email/ HTTP/1.1" 405 10465
+[2025-08-06 14:12:11,670] INFO [serializers:144] User femi@example.com verified email successfully.
+[2025-08-06 14:12:11,677] INFO [basehttp:213] "POST /users/verify-email/ HTTP/1.1" 200 10442
+[2025-08-06 14:12:51,216] WARNING [log:253] Method Not Allowed: /users/login/
+[2025-08-06 14:12:51,217] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 405 10394
+[2025-08-06 14:13:16,111] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 11084
+[2025-08-06 14:21:18,666] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-06 14:21:20,376] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 14:28:10,400] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-06 14:28:12,262] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 14:36:36,108] WARNING [log:253] Not Found: /users/logout/
+[2025-08-06 14:36:36,108] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 404 3298
+[2025-08-06 14:38:52,532] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-06 14:38:54,623] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 14:38:56,987] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 14:38:56,988] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8530
+[2025-08-06 14:49:21,863] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-06 14:49:24,093] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 14:49:38,200] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 14:49:38,200] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8530
+[2025-08-06 14:50:29,506] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-06 14:50:31,641] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 14:50:40,431] WARNING [log:253] Unauthorized: /users/api/logout/
+[2025-08-06 14:50:40,433] WARNING [basehttp:213] "GET /users/api/logout/ HTTP/1.1" 401 8538
+[2025-08-06 14:57:09,233] WARNING [log:253] Method Not Allowed: /users/login/
+[2025-08-06 14:57:09,235] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 405 10394
+[2025-08-06 14:57:39,290] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 14:57:39,291] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 10390
+[2025-08-06 14:59:00,770] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 14:59:00,771] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 10390
+[2025-08-06 14:59:45,994] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 14:59:45,995] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 10413
+[2025-08-06 15:02:53,139] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 11084
+[2025-08-06 15:02:59,164] WARNING [log:253] Unauthorized: /users/api/logout/
+[2025-08-06 15:02:59,165] WARNING [basehttp:213] "GET /users/api/logout/ HTTP/1.1" 401 8538
+[2025-08-06 15:03:00,970] WARNING [log:253] Unauthorized: /users/api/logout/
+[2025-08-06 15:03:00,971] WARNING [basehttp:213] "GET /users/api/logout/ HTTP/1.1" 401 8538
+[2025-08-06 15:03:08,519] WARNING [log:253] Unauthorized: /users/api/logout/
+[2025-08-06 15:03:08,519] WARNING [basehttp:213] "GET /users/api/logout/ HTTP/1.1" 401 8538
+[2025-08-06 15:03:09,962] WARNING [log:253] Unauthorized: /users/api/logout/
+[2025-08-06 15:03:09,963] WARNING [basehttp:213] "GET /users/api/logout/ HTTP/1.1" 401 8538
+[2025-08-06 15:03:16,144] WARNING [log:253] Unauthorized: /users/api/logout/
+[2025-08-06 15:03:16,144] WARNING [basehttp:213] "GET /users/api/logout/ HTTP/1.1" 401 8538
+[2025-08-06 15:03:17,357] WARNING [log:253] Unauthorized: /users/api/logout/
+[2025-08-06 15:03:17,358] WARNING [basehttp:213] "GET /users/api/logout/ HTTP/1.1" 401 8538
+[2025-08-06 15:07:24,756] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-06 15:07:29,195] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 15:07:33,399] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-06 15:07:35,118] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 15:07:43,074] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-06 15:07:44,771] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 15:08:05,112] WARNING [log:253] Not Found: /users/api/logout/
+[2025-08-06 15:08:05,113] WARNING [basehttp:213] "GET /users/api/logout/ HTTP/1.1" 404 3571
+[2025-08-06 15:08:33,966] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 15:08:33,966] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8530
+[2025-08-06 15:12:11,429] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-06 15:12:13,492] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 15:12:17,342] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 15:12:17,343] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8530
+[2025-08-06 15:35:34,554] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 15:35:34,557] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8530
+[2025-08-06 15:41:31,537] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-06 15:41:33,373] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 15:43:54,947] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-06 15:43:56,342] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 15:45:53,099] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-06 15:45:54,416] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 15:46:07,748] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 15:46:07,749] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8518
+[2025-08-06 15:46:09,535] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 15:46:09,544] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8518
+[2025-08-06 15:46:10,938] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 15:46:10,939] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8518
+[2025-08-06 15:46:11,893] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 15:46:11,893] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8518
+[2025-08-06 15:46:51,855] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 15:46:51,856] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8518
+[2025-08-06 15:51:27,011] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:51:27,012] WARNING [basehttp:213] "OPTIONS /users/login/ HTTP/1.1" 401 8529
+[2025-08-06 15:51:40,074] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:51:40,075] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:51:55,989] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:51:55,990] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:51:57,149] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:51:57,150] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:51:58,236] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:51:58,238] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:51:59,421] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:51:59,425] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:52:00,433] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:52:00,434] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:52:01,421] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:52:01,423] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:52:14,037] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:52:14,038] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:52:17,312] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:52:17,313] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:52:18,454] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:52:18,456] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:52:19,592] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:52:19,593] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:52:55,620] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:52:55,621] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:52:58,355] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:52:58,356] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:52:59,301] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:52:59,302] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:53:38,470] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 15:53:43,761] WARNING [log:253] Not Found: /
+[2025-08-06 15:53:43,767] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-06 15:53:53,610] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:53:53,613] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:55:26,483] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 15:55:29,821] WARNING [log:253] Not Found: /
+[2025-08-06 15:55:29,822] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-06 15:55:41,838] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:55:41,839] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 15:56:28,462] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 15:56:28,463] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:00:06,061] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:00:06,062] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:00:07,411] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:00:07,414] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:10:37,000] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 16:10:37,001] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8518
+[2025-08-06 16:19:37,977] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:19:37,979] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:19:40,044] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:19:40,046] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:19:41,214] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:19:41,215] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:19:43,144] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:19:43,145] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:19:44,006] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:19:44,009] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:28:43,713] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:28:43,714] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:30:08,688] WARNING [log:253] Unauthorized: /users/verify-email/
+[2025-08-06 16:30:08,690] WARNING [basehttp:213] "GET /users/verify-email/ HTTP/1.1" 401 8560
+[2025-08-06 16:30:48,158] WARNING [log:253] Unauthorized: /users/register/
+[2025-08-06 16:30:48,160] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 401 8555
+[2025-08-06 16:39:37,258] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 16:39:47,529] WARNING [log:253] Not Found: /
+[2025-08-06 16:39:47,530] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-06 16:40:03,224] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:40:03,227] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:40:42,850] WARNING [log:253] Unauthorized: /users/register/
+[2025-08-06 16:40:42,851] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 401 8555
+[2025-08-06 16:41:18,213] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 16:41:18,214] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8518
+[2025-08-06 16:44:58,424] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-06 16:45:00,434] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 16:45:05,910] WARNING [log:253] Method Not Allowed: /users/register/
+[2025-08-06 16:45:05,911] WARNING [basehttp:213] "GET /users/register/ HTTP/1.1" 405 10418
+[2025-08-06 16:47:01,138] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 16:47:01,141] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8518
+[2025-08-06 16:47:14,042] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:47:14,043] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 401 8525
+[2025-08-06 16:52:39,397] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-06 16:52:41,227] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 16:52:44,298] WARNING [log:253] Method Not Allowed: /users/login/
+[2025-08-06 16:52:44,299] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 405 10394
+[2025-08-06 16:53:46,436] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 16:53:46,437] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 10390
+[2025-08-06 16:54:58,682] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 11084
+[2025-08-06 16:55:27,066] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-06 16:55:27,068] WARNING [basehttp:213] "GET /users/logout/ HTTP/1.1" 401 8518
+[2025-08-06 17:23:52,469] WARNING [log:253] Method Not Allowed: /users/login/
+[2025-08-06 17:23:52,473] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 405 10394
+[2025-08-06 17:24:57,074] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-06 17:24:57,074] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 10413
+[2025-08-06 17:28:57,868] WARNING [log:253] Bad Request: /users/login/
+[2025-08-06 17:28:57,868] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 400 76
+[2025-08-06 17:28:57,868] INFO [basehttp:213] code 400, message Bad request syntax ('{')
+[2025-08-06 17:28:57,883] WARNING [basehttp:213] "{" 400 -
+[2025-08-06 17:30:18,202] WARNING [log:253] Bad Request: /users/login/
+[2025-08-06 17:30:18,202] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 400 76
+[2025-08-06 17:30:18,202] INFO [basehttp:213] code 400, message Bad request syntax ('{')
+[2025-08-06 17:30:18,202] WARNING [basehttp:213] "{" 400 -
+[2025-08-06 17:31:07,874] WARNING [log:253] Bad Request: /users/login/
+[2025-08-06 17:31:07,874] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 400 76
+[2025-08-06 17:31:07,874] INFO [basehttp:213] code 400, message Bad request version ('"femi@example.com",')
+[2025-08-06 17:31:07,874] WARNING [basehttp:213] "{ "email": "femi@example.com"," 400 -
+[2025-08-06 17:33:51,805] WARNING [log:253] Bad Request: /users/login/
+[2025-08-06 17:33:51,836] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 400 76
+[2025-08-06 17:33:51,836] INFO [basehttp:213] code 400, message Bad request version ('["femi@example.com"],')
+[2025-08-06 17:33:51,852] WARNING [basehttp:213] "{ "email": ["femi@example.com"]," 400 -
+[2025-08-06 17:34:34,211] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 11084
+[2025-08-06 17:35:50,668] WARNING [log:253] Bad Request: /users/login/
+[2025-08-06 17:35:50,668] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 400 76
+[2025-08-06 17:35:50,683] INFO [basehttp:213] code 400, message Bad request version ('"femi@example.com",')
+[2025-08-06 17:35:50,683] WARNING [basehttp:213] "{ "email": "femi@example.com"," 400 -
+[2025-08-06 17:38:48,828] WARNING [log:253] Bad Request: /users/login/
+[2025-08-06 17:38:48,828] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 400 76
+[2025-08-06 17:38:48,828] INFO [basehttp:213] code 400, message Bad request version ('"femi@example.com",')
+[2025-08-06 17:38:48,828] WARNING [basehttp:213] "{ "email": "femi@example.com"," 400 -
+[2025-08-06 17:39:17,637] WARNING [log:253] Bad Request: /users/login/
+[2025-08-06 17:39:17,653] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 400 76
+[2025-08-06 17:39:17,653] INFO [basehttp:213] code 400, message Bad request version ('"femi@example.com",')
+[2025-08-06 17:39:17,653] WARNING [basehttp:213] "{ "email": "femi@example.com"," 400 -
+[2025-08-06 17:41:57,459] WARNING [log:253] Bad Request: /users/login/
+[2025-08-06 17:41:57,459] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 400 76
+[2025-08-06 17:41:57,459] INFO [basehttp:213] code 400, message Bad request syntax ('{')
+[2025-08-06 17:41:57,475] WARNING [basehttp:213] "{" 400 -
+[2025-08-06 17:51:51,897] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-06 17:51:58,083] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 17:52:06,617] WARNING [log:253] Bad Request: /users/login/
+[2025-08-06 17:52:06,617] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 400 76
+[2025-08-06 17:52:06,617] INFO [basehttp:213] code 400, message Bad request syntax ('{')
+[2025-08-06 17:52:06,617] WARNING [basehttp:213] "{" 400 -
+[2025-08-06 17:57:34,656] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 639
+[2025-08-06 18:04:49,510] INFO [views:95] User logged out: femi@example.com | IP: 127.0.0.1 | Agent: PostmanRuntime/7.45.0
+[2025-08-06 18:04:49,515] INFO [basehttp:213] "POST /users/logout/ HTTP/1.1" 205 31
+[2025-08-06 18:12:16,655] WARNING [log:253] Unauthorized: /users/verify-email/
+[2025-08-06 18:12:16,656] WARNING [basehttp:213] "GET /users/verify-email/ HTTP/1.1" 401 8560
+[2025-08-06 18:13:08,800] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-06 18:13:12,020] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 18:13:13,967] WARNING [log:253] Method Not Allowed: /users/verify-email/
+[2025-08-06 18:13:13,967] WARNING [basehttp:213] "GET /users/verify-email/ HTTP/1.1" 405 10465
+[2025-08-06 18:36:47,339] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-06 18:36:49,114] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-06 18:37:27,247] WARNING [log:253] Not Found: /users/users/token/refresh/
+[2025-08-06 18:37:27,247] WARNING [basehttp:213] "GET /users/users/token/refresh/ HTTP/1.1" 404 3873
+[2025-08-06 18:38:03,169] WARNING [log:253] Method Not Allowed: /users/token/refresh/
+[2025-08-06 18:38:03,169] WARNING [basehttp:213] "GET /users/token/refresh/ HTTP/1.1" 405 12094
+[2025-08-07 16:04:27,570] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:04:59,877] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\models.py changed, reloading.
+[2025-08-07 16:05:04,513] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:05:06,914] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\utils\email.py changed, reloading.
+[2025-08-07 16:05:08,746] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:06:26,188] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-07 16:06:28,208] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:06:35,852] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-07 16:06:37,344] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:14:43,957] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-07 16:14:45,639] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:14:52,192] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-07 16:14:54,152] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:14:57,138] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-07 16:14:58,627] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:24:13,444] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-07 16:24:15,005] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:51:27,009] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-07 16:51:31,411] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:51:47,555] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-07 16:51:49,086] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:52:02,702] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\models.py changed, reloading.
+[2025-08-07 16:52:04,667] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:54:53,518] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-07 16:54:55,027] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:57:45,438] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\urls.py changed, reloading.
+[2025-08-07 16:57:47,620] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 16:59:51,634] WARNING [log:253] Not Found: /
+[2025-08-07 16:59:51,636] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-07 17:00:39,012] WARNING [log:253] Method Not Allowed: /users/login/
+[2025-08-07 17:00:39,012] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 405 10394
+[2025-08-07 17:00:45,043] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-07 17:00:45,048] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 9855
+[2025-08-07 17:00:45,297] INFO [basehttp:213] "GET /static/rest_framework/css/prettify.css HTTP/1.1" 304 0
+[2025-08-07 17:00:45,297] INFO [basehttp:213] "GET /static/rest_framework/css/default.css HTTP/1.1" 304 0
+[2025-08-07 17:00:45,297] INFO [basehttp:213] "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 304 0
+[2025-08-07 17:00:45,297] INFO [basehttp:213] "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 304 0
+[2025-08-07 17:00:45,336] INFO [basehttp:213] "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 304 0
+[2025-08-07 17:00:45,336] INFO [basehttp:213] "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 304 0
+[2025-08-07 17:00:45,336] INFO [basehttp:213] "GET /static/rest_framework/js/csrf.js HTTP/1.1" 304 0
+[2025-08-07 17:00:45,336] INFO [basehttp:213] "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 304 0
+[2025-08-07 17:00:45,336] INFO [basehttp:213] "GET /static/rest_framework/js/default.js HTTP/1.1" 304 0
+[2025-08-07 17:00:45,336] INFO [basehttp:213] "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 304 0
+[2025-08-07 17:00:45,355] INFO [basehttp:213] "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 304 0
+[2025-08-07 17:00:45,517] INFO [basehttp:213] "GET /static/rest_framework/img/grid.png HTTP/1.1" 304 0
+[2025-08-07 17:01:15,116] WARNING [log:253] Method Not Allowed: /users/login/
+[2025-08-07 17:01:15,118] WARNING [basehttp:213] "GET /users/login/ HTTP/1.1" 405 10394
+[2025-08-07 17:02:06,126] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 11084
+[2025-08-07 17:02:15,177] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-07 17:02:15,178] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 9855
+[2025-08-07 17:02:17,197] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-07 17:02:17,197] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 9855
+[2025-08-07 17:02:37,843] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-07 17:02:37,846] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 9855
+[2025-08-07 17:06:47,932] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 639
+[2025-08-07 17:08:11,153] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 242
+[2025-08-07 17:11:39,670] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-07 17:11:41,636] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 21:41:50,037] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-07 21:42:13,329] WARNING [log:253] Not Found: /
+[2025-08-07 21:42:13,344] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-07 21:42:57,446] WARNING [log:253] Unauthorized: /users/profile-update/
+[2025-08-07 21:42:57,446] WARNING [basehttp:213] "GET /users/profile-update/ HTTP/1.1" 401 172
+[2025-08-07 21:44:22,076] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 639
+[2025-08-07 21:44:53,470] WARNING [log:253] Method Not Allowed: /users/profile-update/
+[2025-08-07 21:44:53,472] WARNING [basehttp:213] "GET /users/profile-update/ HTTP/1.1" 405 40
+[2025-08-07 21:45:11,342] WARNING [log:253] Bad Request: /users/profile-update/
+[2025-08-07 21:45:11,342] WARNING [basehttp:213] "PUT /users/profile-update/ HTTP/1.1" 400 37
+[2025-08-07 21:51:29,218] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 77
+[2025-08-07 22:03:15,031] WARNING [log:253] Method Not Allowed: /users/profile/
+[2025-08-07 22:03:15,031] WARNING [basehttp:213] "PATCH /users/profile/ HTTP/1.1" 405 42
+[2025-08-07 22:03:22,118] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 242
+[2025-08-07 22:11:26,844] WARNING [log:253] Method Not Allowed: /users/profile-update/
+[2025-08-07 22:11:26,844] WARNING [basehttp:213] "GET /users/profile-update/ HTTP/1.1" 405 40
+[2025-08-07 22:11:32,668] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 77
+[2025-08-08 16:25:25,219] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 16:25:56,624] WARNING [log:253] Not Found: /
+[2025-08-08 16:25:56,626] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-08 16:26:23,998] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 639
+[2025-08-08 16:27:05,573] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 77
+[2025-08-08 17:24:41,657] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-08 17:24:48,971] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 17:25:31,254] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-08 17:25:32,764] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 17:25:44,680] WARNING [log:253] Unauthorized: /users/profile-update/
+[2025-08-08 17:25:44,680] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 401 172
+[2025-08-08 17:26:01,815] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 639
+[2025-08-08 17:29:07,894] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 77
+[2025-08-08 17:33:38,601] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-08 17:33:40,176] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 17:34:02,364] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 77
+[2025-08-08 17:49:34,506] WARNING [log:253] Unsupported Media Type: /users/profile-update/
+[2025-08-08 17:49:34,506] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 415 68
+[2025-08-08 17:49:51,775] WARNING [log:253] Unsupported Media Type: /users/profile-update/
+[2025-08-08 17:49:51,775] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 415 68
+[2025-08-08 17:50:03,950] WARNING [log:253] Unsupported Media Type: /users/profile-update/
+[2025-08-08 17:50:03,950] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 415 68
+[2025-08-08 17:54:32,008] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-08 17:54:34,087] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 17:54:52,399] WARNING [log:253] Unsupported Media Type: /users/profile-update/
+[2025-08-08 17:54:52,399] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 415 68
+[2025-08-08 17:59:00,430] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-08 17:59:02,198] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 17:59:24,761] WARNING [log:253] Unauthorized: /users/profile-update/
+[2025-08-08 17:59:24,761] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 401 172
+[2025-08-08 17:59:51,988] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 639
+[2025-08-08 18:00:12,554] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 102
+[2025-08-08 18:01:36,219] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 102
+[2025-08-08 18:02:00,346] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 102
+[2025-08-08 18:02:12,058] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-08 18:02:12,058] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-08 18:02:37,425] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-08 18:02:37,425] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-08 18:03:18,050] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 643
+[2025-08-08 18:03:38,028] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 102
+[2025-08-08 18:05:04,027] ERROR [log:253] Internal Server Error: /users/logout/
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework_simplejwt\backends.py", line 160, in decode
+    return jwt.decode(
+           ^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\jwt\api_jwt.py", line 222, in decode
+    decoded = self.decode_complete(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\jwt\api_jwt.py", line 167, in decode_complete
+    self._validate_claims(
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\jwt\api_jwt.py", line 262, in _validate_claims
+    self._validate_exp(payload, now, leeway)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\jwt\api_jwt.py", line 363, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired")
+jwt.exceptions.ExpiredSignatureError: Signature has expired
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 65, in __init__
+    self.payload = token_backend.decode(token, verify=verify)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework_simplejwt\backends.py", line 175, in decode
+    raise TokenBackendExpiredToken(_("Token is expired")) from e
+rest_framework_simplejwt.exceptions.TokenBackendExpiredToken: Token is expired
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py", line 340, in save
+    RefreshToken(self.token).blacklist()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 67, in __init__
+    raise ExpiredTokenError(_("Token is expired")) from e
+rest_framework_simplejwt.exceptions.ExpiredTokenError: Token is expired
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\fields.py", line 595, in fail
+    msg = self.error_messages[key]
+          ~~~~~~~~~~~~~~~~~~~^^^^^
+KeyError: 'bad_token'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py", line 134, in post
+    serializer.save()
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py", line 342, in save
+    self.fail("bad_token")
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\fields.py", line 599, in fail
+    raise AssertionError(msg)
+AssertionError: ValidationError raised by `LogoutSerializer`, but error key `bad_token` does not exist in the `error_messages` dictionary.
+[2025-08-08 18:05:04,102] ERROR [basehttp:213] "POST /users/logout/ HTTP/1.1" 500 156757
+[2025-08-08 18:06:25,703] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-08 18:06:25,703] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 401 176
+[2025-08-08 18:14:25,840] INFO [views:140] User logged out: femi_new@example.com | IP: 127.0.0.1 | Agent: PostmanRuntime/7.45.0
+[2025-08-08 18:14:25,840] INFO [basehttp:213] "POST /users/logout/ HTTP/1.1" 205 31
+[2025-08-08 18:14:46,552] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 102
+[2025-08-08 18:16:06,196] WARNING [log:253] Bad Request: /users/profile-update/
+[2025-08-08 18:16:06,196] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 400 109
+[2025-08-08 18:16:14,859] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 18:16:58,246] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-08 18:16:58,246] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-08 18:17:11,838] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-08 18:17:11,838] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-08 18:17:46,551] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-08 18:17:46,551] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-08 18:17:53,823] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 18:18:20,178] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 18:28:11,161] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-08 18:28:12,861] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 18:32:53,281] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-08 18:32:54,809] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 18:35:40,790] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 18:36:38,229] INFO [basehttp:213] "POST /users/logout/ HTTP/1.1" 205 37
+[2025-08-08 18:36:45,236] WARNING [log:253] Unauthorized: /users/profile-update/
+[2025-08-08 18:36:45,236] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 401 172
+[2025-08-08 18:37:13,350] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 18:37:27,899] WARNING [log:253] Unauthorized: /users/profile-update/
+[2025-08-08 18:37:27,899] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 401 172
+[2025-08-08 18:38:15,879] WARNING [log:253] Unauthorized: /users/profile-update/
+[2025-08-08 18:38:15,879] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 401 172
+[2025-08-08 18:38:46,167] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 18:39:34,091] INFO [basehttp:213] "POST /users/logout/ HTTP/1.1" 205 37
+[2025-08-08 18:39:40,240] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 18:39:55,934] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 18:40:41,876] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 18:42:38,777] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-08 18:42:40,490] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 18:45:14,979] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 18:45:25,280] WARNING [log:253] Bad Request: /users/logout/
+[2025-08-08 18:45:25,280] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 400 31
+[2025-08-08 18:45:38,647] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 18:46:00,686] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 18:46:49,111] INFO [views:140] User logged out: feminew@example.com | IP: 127.0.0.1 | Agent: PostmanRuntime/7.45.0
+[2025-08-08 18:46:49,111] INFO [basehttp:213] "POST /users/logout/ HTTP/1.1" 205 31
+[2025-08-08 18:46:52,645] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 19:14:07,062] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-08 19:14:08,819] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 19:17:05,409] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-08 19:17:07,187] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 19:19:11,782] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 19:21:04,926] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 19:22:07,356] ERROR [log:253] Internal Server Error: /users/logout/
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py", line 155, in post
+    AccessToken(access_token).blacklist()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AccessToken' object has no attribute 'blacklist'
+[2025-08-08 19:22:07,372] ERROR [basehttp:213] "POST /users/logout/ HTTP/1.1" 500 97894
+[2025-08-08 19:23:29,196] WARNING [log:253] Bad Request: /users/logout/
+[2025-08-08 19:23:29,196] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 400 46
+[2025-08-08 19:23:42,020] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 19:23:50,644] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 19:24:16,090] ERROR [log:253] Internal Server Error: /users/logout/
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py", line 155, in post
+    AccessToken(access_token).blacklist()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AccessToken' object has no attribute 'blacklist'
+[2025-08-08 19:24:16,090] ERROR [basehttp:213] "POST /users/logout/ HTTP/1.1" 500 97894
+[2025-08-08 19:25:27,331] WARNING [log:253] Bad Request: /users/logout/
+[2025-08-08 19:25:27,331] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 400 46
+[2025-08-08 19:26:24,316] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 19:30:05,559] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 19:30:56,064] ERROR [log:253] Internal Server Error: /users/logout/
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py", line 155, in post
+    AccessToken(access_token).blacklist()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AccessToken' object has no attribute 'blacklist'
+[2025-08-08 19:30:56,080] ERROR [basehttp:213] "POST /users/logout/ HTTP/1.1" 500 97894
+[2025-08-08 19:31:22,957] WARNING [log:253] Bad Request: /users/logout/
+[2025-08-08 19:31:22,957] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 400 46
+[2025-08-08 19:32:31,869] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 19:34:36,885] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 19:41:58,389] WARNING [log:253] Bad Request: /users/logout/
+[2025-08-08 19:41:58,389] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 400 70
+[2025-08-08 19:42:27,078] ERROR [log:253] Internal Server Error: /users/logout/
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py", line 155, in post
+    AccessToken(access_token).blacklist()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AccessToken' object has no attribute 'blacklist'
+[2025-08-08 19:42:27,094] ERROR [basehttp:213] "POST /users/logout/ HTTP/1.1" 500 97894
+[2025-08-08 19:54:38,498] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-08 19:54:40,778] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 19:55:30,921] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-08 19:55:32,958] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 19:56:48,557] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-08 19:56:50,653] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 19:56:59,941] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-08 19:57:02,052] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 19:57:38,047] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 19:57:43,806] WARNING [log:253] Unauthorized: /users/profile-update/
+[2025-08-08 19:57:43,806] WARNING [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 401 172
+[2025-08-08 19:58:32,110] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 19:58:46,195] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 19:59:10,315] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 19:59:19,937] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 19:59:35,811] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 19:59:46,924] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 20:00:34,441] INFO [basehttp:213] "POST /users/logout/ HTTP/1.1" 205 31
+[2025-08-08 20:00:41,314] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 20:00:48,595] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 20:01:17,560] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 20:01:52,292] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 20:03:29,134] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 20:03:47,394] INFO [basehttp:213] "PATCH /users/profile-update/ HTTP/1.1" 200 101
+[2025-08-08 20:05:13,699] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-08 20:05:38,230] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-08 20:07:03,965] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-08 20:07:03,965] WARNING [basehttp:213] "GET /users/profile/? HTTP/1.1" 401 58
+[2025-08-08 20:08:07,954] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-08 20:12:24,822] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-08 20:15:38,039] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-08 20:15:54,028] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-08 20:16:38,701] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-08 20:16:40,609] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-08 20:17:14,668] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-08 20:17:35,156] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-21 01:39:35,822] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 01:47:10,637] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-21 01:49:36,712] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-21 01:49:36,714] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 401 176
+[2025-08-21 01:51:26,500] WARNING [log:253] Bad Request: /users/logout/
+[2025-08-21 01:51:26,501] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 400 31
+[2025-08-21 01:51:36,335] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-21 01:51:53,999] WARNING [log:253] Bad Request: /users/logout/
+[2025-08-21 01:51:54,000] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 400 31
+[2025-08-21 01:52:33,546] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-21 01:52:33,546] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 401 176
+[2025-08-21 01:53:08,380] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-21 01:53:08,381] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 172
+[2025-08-21 01:53:20,660] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-21 01:53:20,661] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 176
+[2025-08-21 01:53:50,034] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 01:54:23,340] WARNING [log:253] Bad Request: /users/logout/
+[2025-08-21 01:54:23,341] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 400 31
+[2025-08-21 02:00:40,699] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:00:46,791] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:21:23,582] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\models.py changed, reloading.
+[2025-08-21 02:21:29,543] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 02:24:45,838] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-21 02:24:47,898] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 02:27:30,883] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-21 02:27:32,882] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 02:29:09,109] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-21 02:29:10,551] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 02:32:08,116] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-21 02:32:56,120] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-21 02:32:56,120] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 172
+[2025-08-21 02:33:06,287] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:35:50,902] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-21 02:35:50,903] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 401 172
+[2025-08-21 02:37:39,898] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-21 02:37:39,899] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 401 176
+[2025-08-21 02:38:47,419] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-21 02:38:47,419] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 401 58
+[2025-08-21 02:39:05,685] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:39:09,821] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:39:23,268] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-21 02:39:30,032] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:39:39,090] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:40:25,890] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-21 02:40:25,891] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 401 58
+[2025-08-21 02:42:30,646] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:43:02,157] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:45:26,734] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:45:51,086] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-21 02:45:51,087] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 58
+[2025-08-21 02:47:04,486] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 02:47:14,509] WARNING [log:253] Unauthorized: /users/logout/
+[2025-08-21 02:47:14,510] WARNING [basehttp:213] "POST /users/logout/ HTTP/1.1" 401 58
+[2025-08-21 02:50:51,930] INFO [basehttp:213] "POST /users/logout/ HTTP/1.1" 200 37
+[2025-08-21 02:50:57,868] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-21 02:50:57,869] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 77
+[2025-08-21 03:23:13,366] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-21 03:23:17,325] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-21 03:23:17,326] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 172
+[2025-08-21 03:23:40,965] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 266
+[2025-08-21 03:38:53,707] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\utils\logging_utils.py changed, reloading.
+[2025-08-21 03:38:55,866] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 10:12:03,727] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 10:12:14,972] WARNING [log:253] Not Found: /
+[2025-08-21 10:12:14,973] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2306
+[2025-08-21 10:12:15,875] WARNING [log:253] Not Found: /favicon.ico
+[2025-08-21 10:12:15,882] WARNING [basehttp:213] "GET /favicon.ico HTTP/1.1" 404 2357
+[2025-08-21 10:31:01,672] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\urls.py changed, reloading.
+[2025-08-21 10:31:03,816] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 10:38:54,217] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\tasks\urls.py changed, reloading.
+[2025-08-21 10:38:56,111] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 10:39:29,919] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\tasks\urls.py changed, reloading.
+[2025-08-21 10:39:31,542] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 10:41:28,977] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 642
+[2025-08-21 10:45:55,835] ERROR [log:253] Internal Server Error: /tasks/
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\generics.py", line 194, in post
+    return self.create(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\tasks\views.py", line 38, in perform_create
+    log_task_action(
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\tasks\views.py", line 14, in log_task_action
+    log_user_activity(
+TypeError: log_user_activity() got an unexpected keyword argument 'description'
+[2025-08-21 10:45:55,866] ERROR [basehttp:213] "POST /tasks/? HTTP/1.1" 500 113141
+[2025-08-21 10:47:20,550] ERROR [log:253] Internal Server Error: /tasks/
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\generics.py", line 194, in post
+    return self.create(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\tasks\views.py", line 38, in perform_create
+    log_task_action(
+  File "C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\tasks\views.py", line 14, in log_task_action
+    log_user_activity(
+TypeError: log_user_activity() got an unexpected keyword argument 'description'
+[2025-08-21 10:47:20,559] ERROR [basehttp:213] "POST /tasks/ HTTP/1.1" 500 113141
+[2025-08-21 10:56:50,504] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\tasks\views.py changed, reloading.
+[2025-08-21 10:56:52,818] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 10:57:03,602] INFO [basehttp:213] "POST /tasks/ HTTP/1.1" 201 324
+[2025-08-21 10:58:26,774] WARNING [log:253] Method Not Allowed: /tasks/
+[2025-08-21 10:58:26,774] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 405 40
+[2025-08-21 10:58:41,823] WARNING [log:253] Method Not Allowed: /tasks/
+[2025-08-21 10:58:41,824] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 405 40
+[2025-08-21 11:07:33,617] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\tasks\urls.py changed, reloading.
+[2025-08-21 11:07:35,690] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 11:08:27,778] INFO [basehttp:213] "GET /tasks/list HTTP/1.1" 301 0
+[2025-08-21 11:08:27,940] INFO [basehttp:213] "GET /tasks/list/ HTTP/1.1" 200 976
+[2025-08-21 11:12:35,186] INFO [basehttp:213] "GET /tasks/b17f1aa9-bd0f-4b6f-a7a9-f69798daed0b HTTP/1.1" 301 0
+[2025-08-21 11:12:35,193] WARNING [log:253] Unauthorized: /tasks/b17f1aa9-bd0f-4b6f-a7a9-f69798daed0b/
+[2025-08-21 11:12:35,194] WARNING [basehttp:213] "GET /tasks/b17f1aa9-bd0f-4b6f-a7a9-f69798daed0b/ HTTP/1.1" 401 172
+[2025-08-21 11:15:19,976] WARNING [log:253] Unauthorized: /tasks/
+[2025-08-21 11:15:19,977] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 401 172
+[2025-08-21 11:16:01,230] WARNING [log:253] Method Not Allowed: /users/token/refresh/
+[2025-08-21 11:16:01,231] WARNING [basehttp:213] "GET /users/token/refresh/ HTTP/1.1" 405 40
+[2025-08-21 11:16:46,053] WARNING [log:253] Method Not Allowed: /users/token/refresh/
+[2025-08-21 11:16:46,054] WARNING [basehttp:213] "GET /users/token/refresh/ HTTP/1.1" 405 40
+[2025-08-21 13:28:48,693] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 13:28:48,695] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-21 13:29:19,831] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 13:29:19,832] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-21 13:37:37,069] WARNING [log:253] Unauthorized: /users/password-reset/request/
+[2025-08-21 13:37:37,070] WARNING [basehttp:213] "POST /users/password-reset/request/ HTTP/1.1" 401 58
+[2025-08-21 13:57:48,711] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-21 13:57:58,583] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 13:58:19,008] WARNING [log:253] Bad Request: /users/password-reset/request/
+[2025-08-21 13:58:19,009] WARNING [basehttp:213] "POST /users/password-reset/request/ HTTP/1.1" 400 44
+[2025-08-21 13:59:18,886] INFO [basehttp:213] "POST /users/password-reset/request/ HTTP/1.1" 200 40
+[2025-08-21 14:04:55,912] INFO [basehttp:213] "POST /users/password-reset/confirm/ HTTP/1.1" 200 51
+[2025-08-21 14:27:13,526] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 14:27:13,527] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-21 14:29:24,278] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 14:29:24,279] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-21 14:30:43,879] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 14:30:43,880] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-21 14:34:54,524] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 14:35:05,023] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 14:35:05,024] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-21 14:40:09,347] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 14:40:09,348] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-21 14:52:51,405] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 14:52:51,413] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-21 14:58:06,976] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 14:58:06,977] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-21 15:29:33,403] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\base.py changed, reloading.
+[2025-08-21 15:29:39,100] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 15:36:12,761] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\serializers.py changed, reloading.
+[2025-08-21 15:36:14,397] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 15:39:34,495] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\users\views.py changed, reloading.
+[2025-08-21 15:39:36,115] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 15:39:45,382] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 15:39:45,384] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-21 15:48:12,028] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 15:48:12,029] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 56
+[2025-08-21 15:50:54,636] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 639
+[2025-08-21 16:36:14,891] INFO [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 200 290
+[2025-08-21 16:36:15,075] WARNING [log:253] Method Not Allowed: /tasks/
+[2025-08-21 16:36:15,081] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 405 40
+[2025-08-21 17:10:21,804] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\tasks\urls.py changed, reloading.
+[2025-08-21 17:10:24,669] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 17:10:32,806] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\tasks\urls.py changed, reloading.
+[2025-08-21 17:10:34,695] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-21 17:16:56,087] INFO [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 200 290
+[2025-08-21 17:16:56,314] WARNING [views:74] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')], 'password2': [ErrorDetail(string='This field is required.', code='required')]}
+[2025-08-21 17:16:56,338] WARNING [log:253] Bad Request: /users/register/
+[2025-08-21 17:16:56,339] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 90
+[2025-08-21 17:31:06,246] WARNING [log:253] Not Found: /users/lprofile/
+[2025-08-21 17:31:06,247] WARNING [basehttp:213] "GET /users/lprofile/ HTTP/1.1" 404 5115
+[2025-08-21 17:32:12,600] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 242
+[2025-08-21 17:44:53,798] INFO [basehttp:213] "POST /users/logout/ HTTP/1.1" 200 37
+[2025-08-21 17:45:21,839] WARNING [log:253] Unauthorized: /users/profile/
+[2025-08-21 17:45:21,840] WARNING [basehttp:213] "GET /users/profile/ HTTP/1.1" 401 172
+[2025-08-21 17:45:48,050] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 17:45:48,066] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 172
+[2025-08-21 17:46:25,553] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 17:46:25,555] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 172
+[2025-08-21 17:47:32,875] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 17:47:32,876] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 172
+[2025-08-21 17:49:55,404] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 17:49:55,408] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 172
+[2025-08-21 17:50:03,884] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-21 17:50:03,892] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 172
+[2025-08-21 17:59:19,900] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 639
+[2025-08-21 17:59:43,581] INFO [basehttp:213] "GET /users/profile/ HTTP/1.1" 200 242
+[2025-08-21 18:05:41,048] INFO [basehttp:213] "POST /tasks/ HTTP/1.1" 201 347
+[2025-08-21 18:06:20,269] INFO [basehttp:213] "GET /tasks/list/ HTTP/1.1" 200 349
+[2025-08-21 18:18:36,899] INFO [basehttp:213] "GET /tasks/46119811-cb7c-4e98-abcb-5af2c300e856/ HTTP/1.1" 200 347
+[2025-08-23 09:33:17,766] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-23 09:34:54,313] INFO [basehttp:213] "OPTIONS /users/register/ HTTP/1.1" 200 0
+[2025-08-23 09:34:56,049] INFO [serializers:168] User created: ogungbetemitope@gmail.com from IP 127.0.0.1
+[2025-08-23 09:34:58,272] INFO [serializers:187] Sent verification email to ogungbetemitope@gmail.com
+[2025-08-23 09:34:58,306] INFO [views:71] User registered successfully: ogungbetemitope@gmail.com
+[2025-08-23 09:34:58,314] INFO [basehttp:213] "POST /users/register/ HTTP/1.1" 201 171
+[2025-08-23 13:28:25,347] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-23 13:47:02,564] WARNING [log:253] Unauthorized: /users/token/refresh/
+[2025-08-23 13:47:02,592] WARNING [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 401 54
+[2025-08-23 13:47:02,705] WARNING [log:253] Unauthorized: /users/register/
+[2025-08-23 13:47:02,794] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 401 172
+[2025-08-23 13:48:41,477] WARNING [log:253] Unauthorized: /users/token/refresh/
+[2025-08-23 13:48:41,478] WARNING [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 401 54
+[2025-08-23 13:48:43,471] INFO [serializers:168] User created: solomon@example.com from IP 127.0.0.1
+[2025-08-23 13:48:44,772] INFO [serializers:187] Sent verification email to solomon@example.com
+[2025-08-23 13:48:44,860] INFO [views:71] User registered successfully: solomon@example.com
+[2025-08-23 13:48:44,862] INFO [basehttp:213] "POST /users/register/ HTTP/1.1" 201 165
+[2025-08-23 14:26:31,899] WARNING [log:253] Unauthorized: /users/token/refresh/
+[2025-08-23 14:26:31,900] WARNING [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 401 54
+[2025-08-23 14:26:31,954] WARNING [log:253] Unauthorized: /users/verify-email/
+[2025-08-23 14:26:31,959] WARNING [basehttp:213] "GET /users/verify-email/ HTTP/1.1" 401 172
+[2025-08-23 14:27:04,194] WARNING [log:253] Method Not Allowed: /users/verify-email/
+[2025-08-23 14:27:04,195] WARNING [basehttp:213] "GET /users/verify-email/ HTTP/1.1" 405 40
+[2025-08-23 14:28:05,838] WARNING [log:253] Bad Request: /users/verify-email/
+[2025-08-23 14:28:05,839] WARNING [basehttp:213] "POST /users/verify-email/ HTTP/1.1" 400 37
+[2025-08-23 14:31:26,225] INFO [serializers:238] User solomon@example.com verified email successfully.
+[2025-08-23 14:31:26,226] INFO [basehttp:213] "POST /users/verify-email/ HTTP/1.1" 200 42
+[2025-08-25 11:20:34,536] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-08-25 11:21:22,264] INFO [basehttp:213] "OPTIONS /users/login/ HTTP/1.1" 200 0
+[2025-08-25 11:21:22,707] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-25 11:21:22,708] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 172
+[2025-08-25 11:21:22,738] INFO [basehttp:213] "OPTIONS /users/token/refresh/ HTTP/1.1" 200 0
+[2025-08-25 11:21:22,838] WARNING [log:253] Unauthorized: /users/token/refresh/
+[2025-08-25 11:21:22,841] WARNING [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 401 54
+[2025-08-25 12:54:34,934] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-25 12:54:34,935] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-25 13:00:52,510] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-25 13:00:52,511] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-25 13:01:00,029] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-25 13:01:00,030] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-25 13:03:48,189] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-25 13:03:48,190] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-25 13:04:22,778] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-25 13:04:22,778] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-25 13:05:17,361] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-25 13:05:17,363] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-25 13:05:41,006] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-25 13:05:41,011] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-25 13:08:04,269] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-25 13:08:04,271] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-25 13:10:16,792] WARNING [log:253] Unauthorized: /users/login/
+[2025-08-25 13:10:16,796] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-08-25 13:11:54,755] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 639
+[2025-08-25 13:11:55,195] INFO [basehttp:213] "OPTIONS /tasks/ HTTP/1.1" 200 0
+[2025-08-25 13:11:55,333] WARNING [log:253] Method Not Allowed: /tasks/
+[2025-08-25 13:11:55,334] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 405 40
+[2025-08-25 13:13:35,416] INFO [basehttp:213] "POST /tasks/ HTTP/1.1" 201 297
+[2025-08-25 13:14:48,183] INFO [basehttp:213] "POST /tasks/ HTTP/1.1" 201 301
+[2025-08-25 13:15:03,903] INFO [basehttp:213] "OPTIONS / HTTP/1.1" 200 0
+[2025-08-25 13:15:04,595] WARNING [log:253] Not Found: /
+[2025-08-25 13:15:04,596] WARNING [basehttp:213] "GET / HTTP/1.1" 404 2455
+[2025-08-25 13:15:51,745] WARNING [log:253] Method Not Allowed: /tasks/
+[2025-08-25 13:15:51,746] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 405 40
+[2025-08-25 13:18:10,929] INFO [basehttp:213] "POST /tasks/ HTTP/1.1" 201 306
