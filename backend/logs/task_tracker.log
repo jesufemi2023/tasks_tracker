@@ -1408,3 +1408,30 @@ TypeError: log_user_activity() got an unexpected keyword argument 'description'
 [2025-08-25 13:15:51,745] WARNING [log:253] Method Not Allowed: /tasks/
 [2025-08-25 13:15:51,746] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 405 40
 [2025-08-25 13:18:10,929] INFO [basehttp:213] "POST /tasks/ HTTP/1.1" 201 306
+[2025-09-05 13:17:58,808] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-09-05 13:18:12,010] INFO [basehttp:213] "POST /users/login/ HTTP/1.1" 200 639
+[2025-09-05 13:23:24,862] INFO [basehttp:213] "OPTIONS /users/login/ HTTP/1.1" 200 0
+[2025-09-05 13:23:25,126] WARNING [log:253] Unauthorized: /users/login/
+[2025-09-05 13:23:25,127] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 172
+[2025-09-05 13:23:25,181] INFO [basehttp:213] "OPTIONS /users/token/refresh/ HTTP/1.1" 200 0
+[2025-09-05 13:23:25,323] WARNING [log:253] Unauthorized: /users/token/refresh/
+[2025-09-05 13:23:25,325] WARNING [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 401 54
+[2025-09-05 13:23:30,270] WARNING [log:253] Unauthorized: /users/login/
+[2025-09-05 13:23:30,271] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-09-05 13:23:36,773] WARNING [log:253] Unauthorized: /users/login/
+[2025-09-05 13:23:36,774] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
+[2025-09-05 13:23:58,456] INFO [basehttp:213] "OPTIONS /users/register/ HTTP/1.1" 200 0
+[2025-09-05 13:23:58,601] WARNING [views:74] User registration failed. Errors: {'email': [ErrorDetail(string='user with this email already exists.', code='unique')]}
+[2025-09-05 13:23:58,654] WARNING [log:253] Bad Request: /users/register/
+[2025-09-05 13:23:58,655] WARNING [basehttp:213] "POST /users/register/ HTTP/1.1" 400 50
+[2025-09-05 13:24:58,067] INFO [serializers:168] User created: jesufemitemitope@gmail.com from IP 127.0.0.1
+[2025-09-05 13:25:00,500] INFO [serializers:187] Sent verification email to jesufemitemitope@gmail.com
+[2025-09-05 13:25:00,510] INFO [views:71] User registered successfully: jesufemitemitope@gmail.com
+[2025-09-05 13:25:00,516] INFO [basehttp:213] "POST /users/register/ HTTP/1.1" 201 172
+[2025-09-05 13:25:25,382] INFO [basehttp:213] "OPTIONS /users/resend-verification/ HTTP/1.1" 200 0
+[2025-09-05 13:25:25,408] WARNING [log:253] Unauthorized: /users/resend-verification/
+[2025-09-05 13:25:25,413] WARNING [basehttp:213] "POST /users/resend-verification/ HTTP/1.1" 401 172
+[2025-09-05 13:25:25,421] WARNING [log:253] Unauthorized: /users/token/refresh/
+[2025-09-05 13:25:25,422] WARNING [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 401 54
+[2025-09-05 13:25:31,115] WARNING [log:253] Unauthorized: /users/login/
+[2025-09-05 13:25:31,118] WARNING [basehttp:213] "POST /users/login/ HTTP/1.1" 401 33
