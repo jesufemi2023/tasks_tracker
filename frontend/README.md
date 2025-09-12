@@ -1,176 +1,283 @@
-# Task Tracker Pro
+# Task Tracker Pro - Frontend
 
-A modern, professional task management application built with React, TypeScript, and a beautiful design system. Features comprehensive authentication, task management, and a responsive UI perfect for productivity professionals.
+A complete, modern task management application frontend built with **React**, **TypeScript**, **Vite**, **TailwindCSS**, and **ShadCN UI**. Designed to seamlessly connect with a Django backend via ngrok during development.
 
-## ✨ Features
+## 🚀 Features
 
-### 🔐 Authentication System
-- **Complete Auth Flow**: Login, registration, and password reset
-- **JWT Token Management**: Automatic token refresh with secure storage
-- **Protected Routes**: Route-level authentication protection
-- **Form Validation**: Comprehensive validation with user-friendly error messages
+### Authentication & User Management
+- **Complete Auth Flow**: Register, login, logout with JWT tokens
+- **Email Verification**: Secure email verification system with resend functionality
+- **Password Reset**: Full password reset flow with secure token validation
+- **Profile Management**: View and edit user profiles with real-time updates
+- **Protected Routing**: Automatic redirection based on authentication state
 
-### 📋 Task Management
-- **Full CRUD Operations**: Create, read, update, delete tasks
-- **Task Status Management**: Pending, In Progress, Completed, Archived
-- **Priority Levels**: Low, Medium, High priority with visual indicators
-- **Due Date Tracking**: Optional due dates with visual cues
-- **Advanced Filtering**: Filter by status, priority, and sort options
-- **Bulk Actions**: Complete, archive, restore tasks efficiently
+### Design & UX
+- **Modern UI**: Clean, minimalist design with gradient themes
+- **Responsive**: Mobile-first design that works on all devices
+- **Smooth Animations**: Subtle transitions and micro-interactions
+- **Toast Notifications**: Real-time feedback for all user actions
+- **Loading States**: Elegant loading spinners and skeleton screens
 
-### 🎨 Modern Design
-- **Glass-morphism UI**: Modern glass card effects with backdrop blur
-- **Professional Color Palette**: Blue-purple gradient theme optimized for productivity
-- **Smooth Animations**: Hover effects, transitions, and micro-interactions
-- **Dark/Light Mode**: Built-in theme switching capability
-- **Responsive Design**: Mobile-first approach with beautiful layouts
-- **Design System**: Consistent semantic tokens and component variants
+### Technical Features
+- **Axios Integration**: Centralized API client with automatic token refresh
+- **Context Management**: Global auth state with localStorage persistence
+- **Error Handling**: Comprehensive error handling with user-friendly messages
+- **Type Safety**: Full TypeScript implementation with proper typing
+- **Component Library**: Customized ShadCN UI components with design system
 
-### 🛠 Technical Excellence
-- **TypeScript**: Full type safety throughout the application
-- **State Management**: Zustand for efficient state management
-- **API Integration**: Axios with interceptors for seamless backend communication
-- **Form Handling**: React Hook Form with Zod validation
-- **Component Library**: ShadCN UI with custom variants
-- **Build Tool**: Vite for fast development and optimized builds
+## 🛠 Tech Stack
 
-## 🚀 Quick Start
+- **Framework**: React 18 with TypeScript
+- **Build Tool**: Vite
+- **Styling**: TailwindCSS with custom design system
+- **UI Components**: ShadCN UI (customized)
+- **HTTP Client**: Axios with interceptors
+- **State Management**: React Context
+- **Routing**: React Router DOM
+- **Notifications**: React Hot Toast
+- **Icons**: Lucide React
 
-### Prerequisites
-- Node.js 18+ and npm (recommended: install with [nvm](https://github.com/nvm-sh/nvm))
-- Django backend API running (see API endpoints below)
-
-### Installation
-
-```bash
-# Clone the repository
-git clone <your-repo-url>
-cd task-tracker-pro
-
-# Install dependencies
-npm install
-
-# Start the development server
-npm run dev
-```
-
-### Environment Setup
-
-Create a `.env` file in the root directory:
-
-```env
-VITE_API_URL=http://localhost:8000/api
-```
-
-## 📡 API Integration
-
-The frontend is designed to work with a Django REST API. Ensure your backend provides these endpoints:
-
-### Authentication Endpoints
-- `POST /api/users/login/` - User login (returns JWT tokens)
-- `POST /api/users/register/` - User registration
-- `POST /api/users/password-reset/` - Password reset request
-- `POST /api/token/refresh/` - JWT token refresh
-
-### Task Management Endpoints
-- `GET /api/tasks/` - Fetch all tasks
-- `POST /api/tasks/` - Create new task
-- `GET /api/tasks/:id/` - Get single task
-- `PUT /api/tasks/:id/` - Update task
-- `DELETE /api/tasks/:id/` - Delete task
-- `PATCH /api/tasks/:id/complete/` - Mark task as complete
-- `PATCH /api/tasks/:id/archive/` - Archive task
-- `PATCH /api/tasks/:id/restore/` - Restore archived task
-
-## 🏗 Project Structure
+## 📁 Project Structure
 
 ```
 src/
+├── api/
+│   └── axiosClient.ts          # Axios instance with interceptors
 ├── components/
-│   ├── auth/                 # Authentication components
-│   ├── layout/              # Layout components (Navbar, etc.)
-│   ├── tasks/               # Task management components
-│   └── ui/                  # Base UI components (ShadCN)
-├── hooks/                   # Custom React hooks
-├── lib/                     # Utilities and API configuration
-├── pages/                   # Route components
-├── store/                   # Zustand state management
-└── index.css               # Design system and global styles
+│   ├── ui/                     # ShadCN UI components (customized)
+│   ├── ProtectedRoute.tsx      # Route protection components
+│   └── LoadingSpinner.tsx      # Reusable loading component
+├── context/
+│   └── AuthContext.tsx         # Authentication state management
+├── pages/
+│   ├── Home.tsx               # Landing page
+│   ├── Login.tsx              # Sign in page
+│   ├── Register.tsx           # Sign up page
+│   ├── Dashboard.tsx          # Main dashboard
+│   ├── Profile.tsx            # User profile management
+│   ├── ResendVerification.tsx # Email verification resend
+│   ├── VerifyEmailSuccess.tsx # Email verification success
+│   ├── VerifyEmailFailed.tsx  # Email verification failure
+│   ├── PasswordReset.tsx      # Password reset request
+│   └── PasswordResetConfirm.tsx # Password reset confirmation
+├── lib/
+│   └── utils.ts               # Utility functions
+├── index.css                  # Design system & global styles
+└── App.tsx                    # Main app with routing
 ```
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+ and npm
+- Django backend running (see backend setup)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone <your-git-url>
+   cd task-tracker-pro-frontend
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Environment Setup**
+   ```bash
+   cp .env.example .env
+   ```
+   
+   Update `.env` with your backend URL:
+   ```env
+   VITE_API_BASE_URL=https://your-ngrok-url.ngrok-free.app
+   ```
+
+4. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+   The app will be available at `http://localhost:8080`
+
+### Backend Integration with ngrok
+
+1. **Start your Django backend** (typically on `http://localhost:8000`)
+
+2. **Expose with ngrok**
+   ```bash
+   ngrok http 8000
+   ```
+
+3. **Update environment**
+   Copy the ngrok URL and update your `.env`:
+   ```env
+   VITE_API_BASE_URL=https://abc123.ngrok-free.app
+   ```
+
+4. **Restart the frontend** to load the new environment variables
+
+## 🔄 SPA Routing Configuration
+
+This frontend is a **Single Page Application (SPA)** that uses React Router for client-side routing. To ensure all routes work correctly when accessed directly in the browser or after redirects from the Django backend, the Vite development server is configured with **History API Fallback**.
+
+### How It Works
+- **Development**: Vite serves `index.html` for any unknown route, letting React Router handle routing
+- **Production**: Static hosting services should be configured to serve `index.html` for all routes
+- **Direct Access**: Routes like `/verify-email-failed` or `/dashboard` work when accessed directly
+- **Backend Redirects**: Django can safely redirect to frontend routes (e.g., email verification links)
+
+### Configuration
+The `vite.config.ts` includes:
+```typescript
+server: {
+  historyApiFallback: true, // Enables SPA routing support
+}
+```
+
+### Production Deployment
+For production builds, configure your hosting service to:
+1. Serve `index.html` for all routes that don't match static files
+2. Let React Router handle client-side routing
+
+Popular hosting platforms (Netlify, Vercel, etc.) handle this automatically for SPAs.
+
+## 🔧 API Integration
+
+### Backend Endpoints Expected
+- `POST /users/register/` - User registration
+- `POST /users/login/` - User authentication  
+- `POST /users/logout/` - User logout
+- `POST /users/token/refresh/` - Token refresh
+- `GET /users/profile/` - Get user profile
+- `PUT /users/profile-update/` - Update user profile
+- `POST /users/resend-verification/` - Resend verification email
+- `GET /users/verify-email/:token/` - Verify email
+- `POST /users/password-reset/` - Request password reset
+- `POST /users/password-reset/confirm/` - Confirm password reset
+
+### Authentication Flow
+1. **Login/Register** → Receive JWT tokens
+2. **Token Storage** → Stored in localStorage
+3. **Auto-refresh** → Automatic token refresh on 401 responses
+4. **Auto-logout** → Clear tokens and redirect on refresh failure
 
 ## 🎨 Design System
 
-The application uses a comprehensive design system with:
+### Colors
+- **Primary**: Professional blue (`#3b82f6`)
+- **Success**: Fresh green (`#10b981`)
+- **Warning**: Warm amber (`#f59e0b`)
+- **Destructive**: Clean red (`#ef4444`)
 
-- **Semantic Color Tokens**: HSL-based color system for consistency
-- **Custom Component Variants**: Extended ShadCN components
-- **Animation Library**: Smooth transitions and hover effects
-- **Typography Scale**: Consistent text sizing and spacing
-- **Glass-morphism Effects**: Modern visual design language
+### Gradients
+- **Primary Gradient**: Blue to green
+- **Subtle Background**: White to light gray
+- **Card Gradient**: Soft white gradient
 
-## 🔧 Available Scripts
+### Components
+- **Buttons**: Multiple variants (default, hero, outline, ghost)
+- **Cards**: Elevated style with soft shadows
+- **Forms**: Clean inputs with floating labels
+- **Animations**: Fade-in, slide-up, scale effects
 
-```bash
-npm run dev          # Start development server
-npm run build        # Build for production
-npm run preview      # Preview production build
-npm run lint         # Run ESLint
-npm run type-check   # Run TypeScript compiler check
-```
+## 🔐 Security Features
 
-## 🌟 Key Technologies
-
-- **React 18** - Latest React with concurrent features
-- **TypeScript** - Type-safe development
-- **Vite** - Fast build tool and dev server
-- **TailwindCSS** - Utility-first CSS framework
-- **ShadCN UI** - Modern component library
-- **Zustand** - Lightweight state management
-- **React Hook Form** - Performant form library
-- **Zod** - Schema validation
-- **Axios** - HTTP client with interceptors
-- **Lucide React** - Beautiful icon library
-
-## 🔒 Security Features
-
-- JWT token management with automatic refresh
-- Secure localStorage handling
-- Protected route authentication
-- API request/response interceptors
-- Form validation and sanitization
-- XSS protection through React's default escaping
+- **Automatic Token Refresh**: Seamless token renewal
+- **Protected Routes**: Authentication-based route access
+- **Email Verification**: Secure account verification
+- **HTTPS Ready**: Production-ready security headers
+- **Error Boundaries**: Graceful error handling
 
 ## 📱 Responsive Design
 
-The application is fully responsive with:
-- Mobile-first design approach
-- Adaptive layouts for all screen sizes
-- Touch-friendly interactive elements
-- Optimized performance on mobile devices
+- **Mobile First**: Optimized for mobile devices
+- **Breakpoints**: sm, md, lg, xl responsive breakpoints
+- **Touch Friendly**: Proper touch targets and interactions
+- **Performance**: Optimized for all screen sizes
 
 ## 🚀 Deployment
 
-### Lovable Platform
-Simply visit your [Lovable Project](https://lovable.dev/projects/e04106c8-beb3-4f1e-925f-d0d0c29c9bbb) and click Share → Publish.
-
-### Manual Deployment
+### Build for Production
 ```bash
 npm run build
-# Deploy the `dist` folder to your preferred hosting service
 ```
 
-## 📄 License
+### Preview Production Build
+```bash
+npm run preview
+```
 
-This project is ready for production use. Customize and deploy as needed for your task management requirements.
+### Environment Variables for Production
+```env
+VITE_API_BASE_URL=https://your-production-backend.com
+VITE_APP_NAME=Task Tracker Pro
+VITE_APP_VERSION=1.0.0
+```
+
+## 🧪 Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+- `npm run type-check` - Run TypeScript check
+
+## 📝 Usage Examples
+
+### User Registration
+```typescript
+const { register } = useAuth();
+await register(email, password, confirmPassword, fullName);
+// Automatically shows success toast and redirects
+```
+
+### Protected Route Usage
+```typescript
+<ProtectedRoute requireEmailVerification={true}>
+  <Dashboard />
+</ProtectedRoute>
+```
+
+### API Calls with Auto-retry
+```typescript
+// Automatically handles token refresh and retry
+const response = await axiosClient.get('/users/profile/');
+```
 
 ## 🤝 Contributing
 
 1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🆘 Troubleshooting
+
+### Common Issues
+
+**CORS Errors**
+- Ensure your Django backend has proper CORS configuration
+- Check that ngrok URL is correct in `.env`
+
+**Token Issues**
+- Clear browser localStorage: `localStorage.clear()`
+- Check backend token expiration settings
+
+**Build Errors**
+- Clear node_modules: `rm -rf node_modules && npm install`
+- Check TypeScript errors: `npm run type-check`
+
+### Support
+For issues and questions, please check the [GitHub Issues](https://github.com/your-repo/issues) or contact the development team.
+
 ---
 
-**Task Tracker Pro** - Built for modern productivity with beautiful design and powerful functionality.
+**Built with ❤️ for productivity enthusiasts**

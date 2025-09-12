@@ -8,11 +8,14 @@ from users.serializers import UserProfileSerializer,UserProfileUpdateSerializer,
 from users.utils.logging_utils import log_user_activity
 from rest_framework import status,generics,permissions
 from rest_framework.permissions import AllowAny
+from users.utils.email import send_verification_email  # ✅ Import the missing function
 
 logger = logging.getLogger(__name__)
 
 
 from users.models import User
+from django.conf import settings
+from django.shortcuts import redirect
 
 class UserProfileView(generics.RetrieveAPIView):
     serializer_class = UserProfileSerializer
@@ -33,15 +36,24 @@ class UserProfileUpdateView(generics.UpdateAPIView):
 class PasswordResetRequestView(generics.GenericAPIView):
     serializer_class = PasswordResetRequestSerializer
     permission_classes = [AllowAny]
-    
+
     def post(self, request):
         serializer = self.get_serializer(data=request.data)
-        if serializer.is_valid():
-            serializer.save(request)
-            log_user_activity(request=request, user=None, action="PASSWORD_RESET_REQUEST", metadata={"email": request.data.get("email")})
-            return Response({"message": "Password reset email sent."}, status=status.HTTP_200_OK)
-        return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+        serializer.is_valid(raise_exception=True)
 
+        token_obj = serializer.save(request)
+
+        log_user_activity(
+            request=request,
+            user=token_obj.user,
+            action="PASSWORD_RESET_REQUEST",
+            metadata={"email": token_obj.user.email},
+        )
+
+        return Response(
+            {"message": "Password reset email sent."},
+            status=status.HTTP_200_OK
+        )
 
 class PasswordResetConfirmView(generics.GenericAPIView):
     serializer_class = PasswordResetConfirmSerializer
@@ -50,12 +62,21 @@ class PasswordResetConfirmView(generics.GenericAPIView):
     def post(self, request):
         serializer = self.get_serializer(data=request.data)
         if serializer.is_valid():
+            user = serializer.validated_data['user']   # ✅ grab the user from serializer
             serializer.save()
-            log_user_activity(request=request, user=None, action="PASSWORD_RESET_COMPLETE", metadata={"email": request.data.get("email")})
-            return Response({"message": "Password has been reset successfully."}, status=status.HTTP_200_OK)
+
+            log_user_activity(
+                request=request,
+                user=user,
+                action="PASSWORD_RESET_COMPLETE",
+                metadata={"token": request.data.get("token")},  # ✅ log token instead of email
+            )
+
+            return Response(
+                {"message": "Password has been reset successfully."},
+                status=status.HTTP_200_OK
+            )
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
-
-
 
 class RegisterUserAPIView(APIView):
     """
@@ -69,7 +90,10 @@ class RegisterUserAPIView(APIView):
         if serializer.is_valid():
             user = serializer.save()
             logger.info(f"User registered successfully: {user.email}")
-            return Response(serializer.data, status=status.HTTP_201_CREATED)
+            return Response({
+                "user": UserRegistrationSerializer(user).data,
+                "message": "User registered successfully. Please check your email to verify your account."
+            }, status=status.HTTP_201_CREATED)
 
         logger.warning(f"User registration failed. Errors: {serializer.errors}")
         log_user_activity(
@@ -81,23 +105,33 @@ class RegisterUserAPIView(APIView):
 
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
-# users/views.py
 class VerifyEmailAPIView(APIView):
     """
     Endpoint to verify user's email using token sent to them.
     """
     permission_classes = [AllowAny]
-    def post(self, request, *args, **kwargs):
-        serializer = EmailVerificationSerializer(data=request.data, context={"request": request})
+
+    def get(self, request, token, *args, **kwargs):
+        serializer = EmailVerificationSerializer(data={"token": token}, context={"request": request})
         if serializer.is_valid():
             serializer.save()
-            return Response({"message": "Email verified successfully."}, status=status.HTTP_200_OK)
-        return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+            # Redirect to frontend success page
+            frontend_url = getattr(settings, "FRONTEND_URL", "http://localhost:3000")
+            success_url = f"{frontend_url}/verify-email-success"
+            return redirect(success_url)
+        
+        # If invalid token, redirect to frontend error page
+        logger.warning(f"❌ Email verification failed: {serializer.errors}")
+        frontend_url = getattr(settings, "FRONTEND_URL", "http://localhost:3000")
+        error_url = f"{frontend_url}/verify-email-failed"
+        return redirect(error_url)
 
+# users/views.py
 class ResendVerificationView(APIView):
     """
     Resend email verification token to a user's email.
     """
+    permission_classes = [AllowAny]
 
     def post(self, request):
         serializer = ResendVerificationSerializer(
@@ -105,13 +139,20 @@ class ResendVerificationView(APIView):
             context={"request": request}
         )
         if serializer.is_valid():
-            serializer.save()
+            user, token = serializer.save()
+
+            # Pull frontend URL from settings
+           # frontend_url = getattr(settings, "FRONTEND_URL", "http://localhost:3000")
+
+            # Send the email with proper link
+            #send_verification_email(user, token.token)
+
             return Response(
                 {"message": "Verification email resent successfully."},
                 status=status.HTTP_200_OK
             )
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
-# users/views/auth_views.py
+
 class LoginAPIView(APIView):
     """
     Handles user login with JWT and security enhancements.

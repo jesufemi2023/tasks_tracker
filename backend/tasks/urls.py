@@ -13,13 +13,13 @@ from .views import (
 app_name = "tasks"
 
 urlpatterns = [
-    path("", TaskCreateView.as_view(), name="task-create"),
-    path("list/", TaskListView.as_view(), name="task-list"),
+    path("create/", TaskCreateView.as_view(), name="task-create"),
+    path("", TaskListView.as_view(), name="task-list"),
     path("<uuid:pk>/", TaskDetailView.as_view(), name="task-detail"),
-    path("complete/<uuid:pk>/", TaskCompleteView.as_view(), name="task-complete"),
-    path("restore/<uuid:pk>/", TaskRestoreView.as_view(), name="task-restore"),
-    path("delete/<uuid:pk>/", TaskPermanentDeleteView.as_view(), name="task-delete"),
-    path("archive/<uuid:pk>/", TaskDeleteView.as_view(), name="task-archive"),
-    path("update/<uuid:pk>/", TaskUpdateView.as_view(), name="task-update"),
+    path("<uuid:pk>/complete/", TaskCompleteView.as_view(), name="task-complete"),
+    path("<uuid:pk>/restore/", TaskRestoreView.as_view(), name="task-restore"),
+    path("<uuid:pk>/delete/", TaskPermanentDeleteView.as_view(), name="task-delete"),
+    path("<uuid:pk>/archive/", TaskDeleteView.as_view(), name="task-archive"),
+    path("<uuid:pk>/update/", TaskUpdateView.as_view(), name="task-update"),
 ]
 

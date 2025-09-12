@@ -1,4 +1,5 @@
 import logging
+import traceback
 from django.db import transaction
 from django.contrib.auth.password_validation import validate_password
 from rest_framework import serializers
@@ -7,6 +8,7 @@ from users.utils.email import send_verification_email, send_password_reset_email
 from .models import EmailVerificationToken, PasswordResetToken
 from django.utils import timezone
 from django.contrib.auth import get_user_model
+from django.conf import settings
 
 # Initialize logger
 logger = logging.getLogger(__name__)
@@ -60,38 +62,44 @@ class PasswordResetRequestSerializer(serializers.Serializer):
         email = self.validated_data['email']
         user = User.objects.get(email=email)
 
-        # Generate secure token
-        token_obj = PasswordResetToken.generate_token(
-            user=user,
-            ip_address=request.META.get('REMOTE_ADDR'),
-            user_agent=request.META.get('HTTP_USER_AGENT')
-        )
+        try:
+            # Generate secure token
+            token_obj = PasswordResetToken.generate_token(
+                user=user,
+                ip_address=request.META.get('REMOTE_ADDR', '0.0.0.0'),
+                user_agent=request.META.get('HTTP_USER_AGENT', 'unknown')
+            )
 
-        send_password_reset_email(user, token_obj.token)
-        return token_obj
+            # Send reset email
+            send_password_reset_email(user, token_obj.token)
+            return token_obj
+
+        except Exception as e:
+            # Log error for debugging
+            import logging
+            logger = logging.getLogger(__name__)
+            logger.error(f"Password reset error: {e}", exc_info=True)
+            raise serializers.ValidationError("Could not process password reset request.")
+
+
 
 class PasswordResetConfirmSerializer(serializers.Serializer):
-    email = serializers.EmailField()
+    
     token = serializers.CharField()
     new_password = serializers.CharField(write_only=True, min_length=8)
-
     def validate(self, data):
-        try:
-            user = User.objects.get(email=data['email'])
-        except User.DoesNotExist:
-            raise serializers.ValidationError("Invalid email.")
+        
+            try:
+                token_obj = PasswordResetToken.objects.get(token=data['token'])
+            except PasswordResetToken.DoesNotExist:
+                raise serializers.ValidationError("Invalid token.")
 
-        try:
-            token_obj = PasswordResetToken.objects.get(user=user, token=data['token'])
-        except PasswordResetToken.DoesNotExist:
-            raise serializers.ValidationError("Invalid token.")
+            if not token_obj.is_valid():
+                raise serializers.ValidationError("This token is expired or has already been used.")
 
-        if not token_obj.is_valid():
-            raise serializers.ValidationError("This token is expired or has already been used.")
-
-        data['user'] = user
-        data['token_obj'] = token_obj
-        return data
+            data['user'] = token_obj.user
+            data['token_obj'] = token_obj
+            return data
 
     def save(self):
         user = self.validated_data['user']
@@ -126,9 +134,11 @@ class UserRegistrationSerializer(serializers.ModelSerializer):
         style={'input_type': 'password'}
     )
 
+    full_name = serializers.CharField(required=True, max_length=225)
+
     class Meta:
         model = User
-        fields = ['id', 'email', 'password', 'password2']
+        fields = ['id', 'email', 'password', 'password2', 'full_name'] 
         extra_kwargs = {
             'password': {'write_only': True},
             'password2': {'write_only': True},
@@ -152,10 +162,11 @@ class UserRegistrationSerializer(serializers.ModelSerializer):
             raise serializers.ValidationError({"password": str(e)})
 
         return attrs
+    
 
     def create(self, validated_data):
-        password = validated_data.pop('password')
-        validated_data.pop('password2')
+        password = validated_data.pop('password') 
+        validated_data.pop('password2', None)  # Remove password2 as it's not needed beyond validation
         request = self.context.get("request")
         
         ip_address = request.META.get('REMOTE_ADDR') if request else 'Unknown IP'
@@ -167,7 +178,7 @@ class UserRegistrationSerializer(serializers.ModelSerializer):
                 user = User.objects.create_user(password=password, **validated_data)
                 logger.info(f"User created: {user.email} from IP {ip_address}")
 
-                # Invalidate previous unused tokens (although generate_token does this already)
+                # Invalidate previous unused tokens
                 EmailVerificationToken.objects.filter(user=user, is_used=False).delete()
                 logger.debug(f"Cleared previous unused tokens for {user.email}")
 
@@ -182,33 +193,35 @@ class UserRegistrationSerializer(serializers.ModelSerializer):
                 )
                 logger.debug(f"Generated verification token for {user.email}: {token_obj.token}")
 
+                # Get ngrok public URL (set in settings or env var)
+                backend_url = getattr(settings, "backend_URL", "http://localhost:3000")
+
                 # Send verification email
-                send_verification_email(user, token_obj.token)
+                send_verification_email(user, token_obj.token, backend_url)
                 logger.info(f"Sent verification email to {user.email}")
 
                 return user
 
         except Exception as e:
-            logger.error(f"Registration failed for {validated_data.get('email')} from IP {ip_address}: {e}")
-            raise serializers.ValidationError({"detail": "Something went wrong during registration."})
+            # Log full stack trace
+            logger.error(
+                f"Registration failed for {validated_data.get('email')} from IP {ip_address}: {e}\n{traceback.format_exc()}"
+            )
+            # Expose actual error message in response (instead of generic)
+            raise serializers.ValidationError({
+                "detail": f"Registration failed: {str(e)}"
+            })
 
-   
-    def to_representation(self, instance):
-        return {
-            "id": instance.id,
-            "email": instance.email,
-            "message": "User registered successfully. Please check your email to verify your account."
-        }
 
-# users/serializers.py
-
-# users/serializers/email_verification_serializer.py
 class EmailVerificationSerializer(serializers.Serializer):
     token = serializers.CharField()
 
     def validate_token(self, value):
+        """
+        Validate that the token exists, is not expired, and not already used.
+        """
         try:
-            token_obj = EmailVerificationToken.objects.get(token=value)
+            token_obj = EmailVerificationToken.objects.select_related("user").get(token=value)
         except EmailVerificationToken.DoesNotExist:
             raise serializers.ValidationError("Invalid verification token.")
 
@@ -218,24 +231,29 @@ class EmailVerificationSerializer(serializers.Serializer):
         if token_obj.expires_at < timezone.now():
             raise serializers.ValidationError("This token has expired.")
 
+        # ✅ Instead of returning raw string, return the actual token object
         return token_obj
 
     def save(self, **kwargs):
+        """
+        Mark token as used and update the user's email verification status.
+        """
         request = self.context.get("request")
-        token_obj = self.validated_data["token"]
+        token_obj = self.validated_data["token"]  # This is now the object, not a string
         user = token_obj.user
 
-        # Update token and user status
+        # Mark token as used
         token_obj.is_used = True
         token_obj.save(update_fields=["is_used"])
 
+        # Update user
         user.is_active = True
         user.is_email_verified = True
         user.save(update_fields=["is_active", "is_email_verified"])
 
+        # Log activity
         log_user_activity(request=request, user=user, action="EMAIL_VERIFIED")
-
-        logger.info(f"User {user.email} verified email successfully.")
+        logger.info(f"✅ User {user.email} verified email successfully.")
 
         return user
 
@@ -248,7 +266,7 @@ class ResendVerificationSerializer(serializers.Serializer):
         except User.DoesNotExist:
             raise serializers.ValidationError("No account with this email.")
 
-        if user.is_email_verified:  # Or use user.is_email_verified if added
+        if user.is_email_verified:
             raise serializers.ValidationError("This email is already verified.")
         return value
 
@@ -267,22 +285,24 @@ class ResendVerificationSerializer(serializers.Serializer):
         # Generate new token
         token = EmailVerificationToken.generate_token(
             user=user,
-            ip_address=request.META.get('REMOTE_ADDR'),
-            user_agent=request.META.get('HTTP_USER_AGENT')
+            ip_address=request.META.get("REMOTE_ADDR"),
+            user_agent=request.META.get("HTTP_USER_AGENT")
         )
 
-        # Log user activity
+        # Log activity
         log_user_activity(
             request=request,
             user=user,
             action="RESEND_VERIFICATION_EMAIL"
         )
 
-        # Send email
-        send_verification_email(user, token.token)
+        # Use backend URL from settings or env
+        backend_url = getattr(settings, "backend_URL", "http://localhost:3000")
 
-        return user  # Optional but helpful
+        # Send email with ngrok/Lovable link
+        send_verification_email(user, token.token, backend_url)
 
+        return user, token
 
 # users/serializers/auth_serializers.py
 from rest_framework.exceptions import AuthenticationFailed
@@ -326,7 +346,15 @@ class CustomLoginSerializer(serializers.Serializer):
             "email": user.email,
             "access": str(refresh.access_token),
             "refresh": str(refresh),
-            "message": "Login successful."
+            "message": "Login successful.",
+            "user_info": {"id": user.id, 
+                          "full_name": user.full_name, 
+                          "email": user.email,
+                          "is_email_verified": user.is_email_verified,
+                          "avatar": user.avatar,
+                          "phone_number": user.phone_number,
+
+                           },
         }
 
 # users/serializers/logout_serializer.py

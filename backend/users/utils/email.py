@@ -2,67 +2,53 @@
 
 from django.conf import settings
 from django.core.mail import send_mail
+#import resend
+import logging
 
-def send_verification_email(user, token):
-    """
-    Sends a verification email to the user with a unique token link.
-    """
-    base_url = getattr(settings, "FRONTEND_BASE_URL", "http://localhost:3000")
-    verification_link = f"{base_url}/verify-email/?token={token}"
+logger = logging.getLogger(__name__)
 
-    subject = "Verify Your Email - Task Tracker Pro"
-    message = f"""
-Hi {user.email},
+#resend.api_key = settings.RESEND_API_KEY
 
-Thank you for registering on Task Tracker Pro.
 
-To activate your account, please verify your email by clicking the link below:
+def send_verification_email(user, token, frontend_url=None):
+    frontend_url = frontend_url or settings.frontend_URL
+    verification_link = f"{frontend_url}/users/verify-email/{token}/"
 
-{verification_link}
-
-If you did not request this, please ignore this email.
-
-Best regards,  
-Task Tracker Pro Team
+    subject = "Verify Your Email Address"
+    message = f"Hi {user.email},\n\nPlease verify your email by clicking this link: {verification_link}"
+    html_message = f"""
+    <p>Hi {user.email},</p>
+    <p>Please verify your email by clicking the link below:</p>
+    <p><a href="{verification_link}">{verification_link}</a></p>
     """
 
     send_mail(
-        subject=subject.strip(),
-        message=message.strip(),
-        from_email=settings.DEFAULT_FROM_EMAIL,
-        recipient_list=[user.email],
-        fail_silently=False,
+        subject,
+        message,
+        settings.DEFAULT_FROM_EMAIL,
+        [user.email],
+        html_message=html_message,
     )
 
-# users/utils/email_utils.py
 
-from django.core.mail import send_mail
-from django.conf import settings
+def send_password_reset_email(user, token, frontend_url=None):
+    frontend_url =  frontend_url or settings.FRONTEND_URL
+    reset_link = f"{frontend_url}/password-reset/confirm/{token}"
 
-def send_password_reset_email(user, token):
-    base_url = getattr(settings, "FRONTEND_BASE_URL", "http://localhost:3000")
-    reset_link = f"{base_url}/reset-password/?token={token}&email={user.email}"
-
-    subject = "Reset Your Password - Task Tracker Pro"
-    message = f"""
-Hi {user.email},
-
-We received a request to reset your password.
-
-Click the link below to set a new password:
-{reset_link}
-
-If you didn’t request this, just ignore this message.
-
-Thanks,
-Task Tracker Pro
-"""
+    subject = "Reset Your Password"
+    message = f"Hi {user.email},\n\nClick the link below to reset your password:\n{reset_link}"
+    html_message = f"""
+    <p>Hi {user.email},</p>
+    <p>You requested a password reset. Click the link below to reset your password:</p>
+    <p><a href="{reset_link}">{reset_link}</a></p>
+    <p>If you didn’t request this, you can ignore this email.</p>
+    """
 
     send_mail(
-        subject.strip(),
-        message.strip(),
-        from_email=settings.DEFAULT_FROM_EMAIL,
-        recipient_list=[user.email],
-        fail_silently=False,
+        subject,
+        message,
+        settings.DEFAULT_FROM_EMAIL,
+        [user.email],
+        html_message=html_message,
     )
 

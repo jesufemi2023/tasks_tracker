@@ -99,7 +99,9 @@ class TaskDeleteView(generics.DestroyAPIView):
             f"Task '{instance.title}' archived.",
             self.request,
         )
-
+        return Response({
+            "message": f"Task '{instance.title}' archived successfully."
+        }, status=status.HTTP_200_OK)
 
 # ✅ Permanent Delete
 class TaskPermanentDeleteView(generics.DestroyAPIView):
@@ -118,6 +120,9 @@ class TaskPermanentDeleteView(generics.DestroyAPIView):
             self.request,
         )
         instance.delete()
+        return Response({
+            "message": f"Task '{instance.title}' permanently deleted."
+        }, status=status.HTTP_200_OK)
 
 
 # ✅ Mark as Complete
