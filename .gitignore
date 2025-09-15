@@ -38,7 +38,8 @@ media/
 staticfiles/
 .env
 .env.*
-
+.env.production
+.env.development
 # Logs
 *.log
 logs/

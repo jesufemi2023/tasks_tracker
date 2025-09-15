@@ -2555,3 +2555,44 @@ users.models.User.DoesNotExist: User matching query does not exist.
 [2025-09-11 15:38:03,928] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\development.py changed, reloading.
 [2025-09-11 15:38:11,235] INFO [autoreload:667] Watching for file changes with StatReloader
 [2025-09-11 15:39:07,458] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-09-11 15:39:45,627] INFO [basehttp:213] "OPTIONS /tasks/ HTTP/1.1" 200 0
+[2025-09-11 15:50:49,349] INFO [basehttp:213] "OPTIONS /tasks/ HTTP/1.1" 200 0
+[2025-09-11 15:50:49,619] WARNING [log:253] Unauthorized: /tasks/
+[2025-09-11 15:50:49,620] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 401 172
+[2025-09-11 15:50:49,629] INFO [basehttp:213] "OPTIONS /users/token/refresh/ HTTP/1.1" 200 0
+[2025-09-11 15:50:50,092] INFO [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 200 290
+[2025-09-11 15:50:50,228] INFO [basehttp:213] "OPTIONS /tasks/ HTTP/1.1" 200 0
+[2025-09-11 15:50:50,236] WARNING [log:253] Unauthorized: /tasks/
+[2025-09-11 15:50:50,237] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 401 172
+[2025-09-11 15:50:50,282] INFO [basehttp:213] "OPTIONS /users/token/refresh/ HTTP/1.1" 200 0
+[2025-09-11 15:50:50,384] INFO [basehttp:213] "GET /tasks/ HTTP/1.1" 200 266
+[2025-09-11 15:50:50,396] INFO [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 200 290
+[2025-09-11 15:50:50,503] INFO [basehttp:213] "GET /tasks/ HTTP/1.1" 200 266
+[2025-09-11 21:20:23,228] INFO [basehttp:213] "OPTIONS /tasks/ HTTP/1.1" 200 0
+[2025-09-11 21:20:23,284] WARNING [log:253] Unauthorized: /tasks/
+[2025-09-11 21:20:23,284] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 401 172
+[2025-09-11 21:20:23,445] INFO [basehttp:213] "OPTIONS /users/token/refresh/ HTTP/1.1" 200 0
+[2025-09-11 21:20:23,910] INFO [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 200 290
+[2025-09-11 21:20:24,089] INFO [basehttp:213] "GET /tasks/ HTTP/1.1" 200 266
+[2025-09-12 08:25:02,189] INFO [basehttp:213] "OPTIONS /tasks/ HTTP/1.1" 200 0
+[2025-09-12 08:25:02,277] WARNING [log:253] Unauthorized: /tasks/
+[2025-09-12 08:25:02,277] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 401 172
+[2025-09-12 08:25:02,295] INFO [basehttp:213] "OPTIONS /users/token/refresh/ HTTP/1.1" 200 0
+[2025-09-12 08:25:02,752] INFO [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 200 290
+[2025-09-12 08:25:03,008] INFO [basehttp:213] "GET /tasks/ HTTP/1.1" 200 266
+[2025-09-12 09:38:06,536] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\development.py changed, reloading.
+[2025-09-12 09:38:16,865] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-09-12 09:38:37,730] WARNING [log:253] Unauthorized: /tasks/
+[2025-09-12 09:38:37,731] WARNING [basehttp:213] "GET /tasks/ HTTP/1.1" 401 172
+[2025-09-12 09:38:38,071] INFO [basehttp:213] "POST /users/token/refresh/ HTTP/1.1" 200 290
+[2025-09-12 09:38:38,478] INFO [basehttp:213] "GET /tasks/ HTTP/1.1" 200 266
+[2025-09-12 13:41:49,391] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\wsgi.py changed, reloading.
+[2025-09-12 13:42:05,943] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-09-12 13:45:21,609] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\wsgi.py changed, reloading.
+[2025-09-12 13:45:24,027] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-09-13 11:46:02,098] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-09-13 11:51:17,228] INFO [autoreload:265] C:\Users\HP\OneDrive\Documents\task_tracker_pro\backend\config\settings\production.py changed, reloading.
+[2025-09-13 11:51:19,860] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-09-13 13:32:28,734] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-09-13 13:37:54,874] INFO [autoreload:667] Watching for file changes with StatReloader
+[2025-09-13 13:40:21,592] INFO [autoreload:667] Watching for file changes with StatReloader
